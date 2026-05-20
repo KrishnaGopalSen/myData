@@ -1,0 +1,1 @@
+/Users/gtpl/Documents/flutterProject/Vallabh/vallabhAgriTrade/build/app/intermediates/cxx/RelWithDebInfo/402h64c6/obj/arm64-v8a

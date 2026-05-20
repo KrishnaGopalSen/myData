@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="searchDialogResultColor">@android:color/secondary_text_light</color>
+    <color name="searchDialogResultHighlightColor">#300c00</color>
+    <color name="colorAccent">#fe3e01</color>
+    <color name="fontText">#777777</color>
+    <color name="textwhite">#FFFFFF</color>
+    <color name="fontTextblack">#333333</color>
+</resources>

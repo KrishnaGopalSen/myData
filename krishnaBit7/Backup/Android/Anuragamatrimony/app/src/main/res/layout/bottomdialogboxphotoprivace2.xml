@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_gravity="center"
+    android:gravity="center"
+    android:layout_weight="1"
+    android:layout_width="match_parent"
+    android:layout_margin="@dimen/_1sdp"
+    android:layout_height="wrap_content"
+    card_view:cardBackgroundColor="#fff">
+    <LinearLayout
+        android:layout_weight="1"
+        android:background="#fff"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_marginBottom="@dimen/_2sdp"
+            android:gravity="center|left"
+            android:orientation="horizontal"
+            android:background="@color/colorPrimary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <ImageView
+                android:layout_marginLeft="@dimen/_1sdp"
+                android:layout_centerHorizontal="true"
+                android:layout_width="@dimen/_155sdp"
+                android:layout_height="@dimen/_50sdp"
+                card_view:srcCompat="@mipmap/logo"/>
+            <LinearLayout
+                android:layout_weight="1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/txtclose"
+                android:textColor="@color/textwhite"
+                android:textStyle="bold"
+                android:textSize="@dimen/_12sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:gravity="center"
+                android:text="Cancel"
+                android:typeface="serif"
+                android:background="@color/colorAccent"
+                android:layout_width="@dimen/_80sdp"
+                android:layout_height="@dimen/_35sdp" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_marginBottom="@dimen/_2sdp"
+            android:layout_marginTop="@dimen/_25sdp"
+            android:layout_marginLeft="@dimen/_4sdp"
+            android:layout_marginRight="@dimen/_4sdp"
+            android:orientation="vertical"
+            android:gravity="bottom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="22dp"
+                    android:layout_weight="1"
+                    android:gravity="center|left"
+                    android:textColor="@color/fontTextblack"
+                    android:textSize="@dimen/_11sdp"
+                    android:typeface="serif" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/_14sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:background="@null"
+                android:ems="10"
+                android:focusable="true"
+                android:hint="Write a note here"
+                android:inputType="textMultiLine"
+                android:textColor="@color/fontText"
+                android:textColorHint="@color/colorAccent"
+                android:textSize="@dimen/_14sdp"
+                android:typeface="serif" />
+
+            <EditText
+                android:id="@+id/txtnotes"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_94sdp"
+                android:layout_marginLeft="@dimen/_14sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:background="@null"
+                android:ems="10"
+                android:focusable="true"
+                android:hint="Write here,360 character are allowed"
+                android:inputType="textMultiLine"
+                android:textColor="@color/fontText"
+                android:textColorHint="@color/fonthint"
+                android:gravity="top|left"
+                android:textSize="@dimen/_14sdp"
+                android:typeface="serif" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_25sdp"
+            android:layout_marginBottom="@dimen/_20sdp"
+            android:gravity="center"
+            android:weightSum="4"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/linearsavenotes"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_35sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:background="@color/colorAccent"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:layout_weight="1.5">
+
+                <TextView
+                    android:layout_width="@dimen/_102sdp"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:layout_marginLeft="@dimen/_5sdp"
+                    android:layout_marginRight="@dimen/_5sdp"
+                    android:drawableTint="#ffffff"
+                    android:gravity="center"
+                    android:text="Save Notes"
+                    android:textAppearance="?android:attr/textAppearanceMedium"
+                    android:textColor="@color/textwhite"
+                    android:textSize="@dimen/_12sdp"
+                    android:textStyle="bold"
+                    android:typeface="serif" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/lineardeletenotes"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_35sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:background="@color/colorAccent"
+                android:gravity="center"
+                android:layout_weight="1.5"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="@dimen/_105sdp"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:layout_marginLeft="@dimen/_5sdp"
+                    android:layout_marginRight="@dimen/_5sdp"
+                    android:drawableTint="#ffffff"
+                    android:gravity="center"
+                    android:text="Delete Note"
+                    android:textAppearance="?android:attr/textAppearanceMedium"
+                    android:textColor="@color/textwhite"
+                    android:textSize="@dimen/_12sdp"
+                    android:textStyle="bold"
+                    android:typeface="serif" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
+

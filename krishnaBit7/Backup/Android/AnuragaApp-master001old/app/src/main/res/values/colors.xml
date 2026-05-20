@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#7f7f7f</color>
+    <color name="colorPrimaryDark">#7f7f7f</color>
+    <color name="colorAccent">#fe3e01</color>
+
+    <color name="colorRed">#e31e24</color>
+    <color name="colorback">#000000</color>
+
+    <color name="centerColor">#999999</color>
+    <color name="endColor">#7f7f7f</color>
+    <color name="startColor">#999999</color>
+    <color name="backgroundcolorwhite">#ffffff</color>
+    <color name="colormenu">#fe3e01</color>
+
+    <color name="iconbackground">#3c763d</color>
+
+    <color name="fontText">#555555</color>
+    <color name="fontblack">#000000</color>
+    <color name="fonthint">#cac9c9</color>
+    <color name="textwhite">#FFFFFF</color>
+    <color name="fontTextblack">#666666</color>
+    <color name="colorline">#d9d9d9</color>
+    <color name="color_iconbottom">#ec9222</color>
+    <color name="color_yellow">#fff701</color>
+    <color name="color_yellow1">#ffae42 </color>
+    <color name="color_withe">#ffffff</color>
+    <color name="color_green">#21EF2F</color>
+    <color name="color_yellow2">#F6F4A9</color>
+</resources>

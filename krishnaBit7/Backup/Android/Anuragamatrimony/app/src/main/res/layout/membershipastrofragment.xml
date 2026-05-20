@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/loginback">
+    <LinearLayout
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <androidx.cardview.widget.CardView
+        xmlns:card_view="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/linear01"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        card_view:cardBackgroundColor="#FFFFFF"
+        card_view:cardCornerRadius="1dp"
+        card_view:cardElevation="2dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_40sdp"
+            android:background="@color/colorAccent"
+            android:gravity="center|left"
+            android:orientation="vertical" >
+            <View
+                android:layout_height="@dimen/_1sdp"
+                android:layout_width="match_parent"
+                android:layout_marginTop="@dimen/_1sdp"
+                android:background="@color/backgroundcolorwhite"/>
+
+            <TextView
+                android:layout_marginLeft="@dimen/_10sdp"
+                android:id="@+id/tsttitles"
+                android:gravity="center"
+                android:layout_weight="1"
+                android:drawableLeft="@drawable/ic_arrow_back_black_24dp"
+                android:textSize="@dimen/_15sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:drawableTint="#ffffff"
+                android:textColor="@color/backgroundcolorwhite" />
+
+            <View
+                android:layout_height="@dimen/_1sdp"
+                android:layout_width="match_parent"
+                android:layout_marginTop="@dimen/_1sdp"
+                android:background="@color/backgroundcolorwhite"/>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+    <ScrollView
+        android:layout_below="@+id/linear01"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/_40sdp"
+        android:background="@android:color/transparent">
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:gravity="center|top"
+            android:background="@android:color/transparent"
+            android:orientation="vertical">
+            <LinearLayout
+                android:orientation="vertical"
+                android:gravity="center|top"
+                android:layout_weight="1"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:layout_marginLeft="@dimen/_5sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:layout_marginBottom="@dimen/_40sdp"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@android:color/transparent">
+                <TextView
+                    android:gravity="center"
+                    android:layout_weight="1"
+                    android:textSize="@dimen/_12sdp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Anuragamatrimony.com presents the following Membership Schemes."
+                    android:textColor="@color/fontText"
+                    android:typeface="serif"/>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    card_view:cardBackgroundColor="#FFFFFF"
+                    card_view:cardCornerRadius="@dimen/_10sdp"
+                    card_view:cardElevation="@dimen/_5sdp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/colorAccent"
+                        android:gravity="center|left"
+                        android:orientation="vertical" >
+                        <View
+                            android:layout_height="@dimen/_1sdp"
+                            android:layout_width="match_parent"
+                            android:layout_marginTop="@dimen/_1sdp"
+                            android:background="@color/backgroundcolorwhite"/>
+                        <LinearLayout
+                            android:gravity="center|left"
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="@dimen/_55sdp"
+                                android:gravity="center"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:background="@color/colorAccent"
+                                    android:gravity="center"
+                                    android:text="Astro Membership"
+                                    android:textColor="@color/textwhite"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="@dimen/_3sdp"
+                                    android:background="@color/colorAccent"
+                                    android:gravity="center"
+                                    android:text="Rs. 500/-"
+                                    android:textColor="@color/textwhite"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+
+
+                        </LinearLayout>
+                        <View
+                            android:layout_height="@dimen/_1sdp"
+                            android:layout_width="match_parent"
+                            android:layout_marginTop="@dimen/_1sdp"
+                            android:background="@color/backgroundcolorwhite"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView
+                    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                    android:id="@+id/cardviewsilver"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    card_view:cardBackgroundColor="@color/backgroundcolorwhite"
+                    card_view:cardCornerRadius="@dimen/_10sdp"
+                    card_view:cardElevation="@dimen/_5sdp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent"
+                        android:gravity="center|left"
+                        android:orientation="vertical" >
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+
+                <androidx.cardview.widget.CardView
+                    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/_2sdp"
+                    card_view:cardBackgroundColor="#FFFFFF"
+                    card_view:cardCornerRadius="@dimen/_10sdp"
+                    card_view:cardElevation="@dimen/_5sdp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/colorAccent"
+                        android:gravity="center|left"
+                        android:orientation="vertical" >
+                        <View
+                            android:layout_height="@dimen/_1sdp"
+                            android:layout_width="match_parent"
+                            android:layout_marginTop="@dimen/_1sdp"
+                            android:background="@color/backgroundcolorwhite"/>
+                        <View
+                            android:layout_height="@dimen/_1sdp"
+                            android:layout_width="match_parent"
+                            android:layout_marginTop="@dimen/_1sdp"
+                            android:background="@color/backgroundcolorwhite"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView
+                    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                    android:id="@+id/cardviewGold"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    card_view:cardBackgroundColor="@color/backgroundcolorwhite"
+                    card_view:cardCornerRadius="@dimen/_10sdp"
+                    card_view:cardElevation="@dimen/_5sdp">
+
+                </androidx.cardview.widget.CardView>
+
+
+
+
+
+
+
+
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardviewFree"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:layout_marginBottom="@dimen/_10sdp"
+                    card_view:cardBackgroundColor="@color/backgroundcolorwhite"
+                    card_view:cardCornerRadius="@dimen/_10sdp"
+                    card_view:cardElevation="@dimen/_5sdp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="36dp"
+                        android:background="@android:color/transparent"
+                        android:gravity="center|left"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/txt_astro"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@color/colorAccent"
+                            android:gravity="center"
+                            android:text="Buy Now"
+                            android:textColor="@color/color_withe"
+                            android:textSize="@dimen/_15sdp"
+                            android:textStyle="bold"
+                            android:typeface="serif" />
+
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

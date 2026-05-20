@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:orientation="vertical"
+android:layout_gravity="center|left|top"
+android:background="@drawable/loginback"
+app:layout_behavior="@string/appbar_scrolling_view_behavior"
+tools:context=".HomePackage.MatchingProfileActivity"
+tools:showIn="@layout/app_bar_matchingresult">
+<LinearLayout
+    android:layout_marginTop="@dimen/_2sdp"
+    android:orientation="horizontal"
+    android:background="@color/colorAccent"
+    android:layout_width="match_parent"
+    android:gravity="center|left"
+    android:layout_height="@dimen/_30sdp">
+    <TextView
+        android:layout_marginLeft="@dimen/_10sdp"
+        android:id="@+id/txttotalno"
+        android:layout_weight="1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:typeface="serif"
+        android:gravity="center|left"
+        android:textSize="@dimen/_10sdp"
+        android:textColor="@color/textwhite"/>
+
+    <TextView
+        android:id="@+id/txtpages"
+        android:layout_marginRight="@dimen/_12sdp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:typeface="serif"
+        android:gravity="center|left"
+        android:textSize="@dimen/_10sdp"
+        android:textColor="@color/textwhite"/>
+
+</LinearLayout>
+
+<androidx.recyclerview.widget.RecyclerView
+    android:layout_marginTop="@dimen/_2sdp"
+    android:layout_weight="1"
+    android:id="@+id/recycler_viewResult"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" />
+<!--    commented by RM to correct position ok button-->
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:background="@color/colorAccent"-->
+<!--        android:gravity="left|center"-->
+<!--        android:orientation="horizontal">-->
+
+<!--        <EditText-->
+<!--            android:id="@+id/enter_page"-->
+<!--            android:layout_width="110dp"-->
+<!--            android:layout_height="match_parent"-->
+<!--            android:backgroundTint="@color/backgroundcolorwhite"-->
+<!--            android:hint="Enter Page No.">-->
+
+<!--        </EditText>-->
+
+<!--        <Button-->
+<!--            android:id="@+id/btn1"-->
+<!--            android:layout_width="64dp"-->
+<!--            android:layout_height="@dimen/_32sdp"-->
+<!--            android:background="@color/colorAccent"-->
+<!--            android:gravity="center"-->
+<!--            android:text="Ok"-->
+<!--            android:textAllCaps="false"-->
+<!--            android:textColor="@color/textwhite"-->
+<!--            android:textSize="@dimen/_12sdp"-->
+<!--            android:textStyle="bold"-->
+<!--            android:typeface="serif" />-->
+
+
+<!--        &lt;!&ndash;            <Button&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:id="@+id/btn2"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:layout_width="28dp"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:layout_height="@dimen/_32sdp"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:background="@color/colorAccent"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:gravity="center"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:text="2"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:textAllCaps="false"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:textColor="@color/textwhite"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:textSize="@dimen/_12sdp"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:textStyle="bold"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:typeface="serif" />&ndash;&gt;-->
+
+<!--        &lt;!&ndash;            <Button&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:id="@+id/btn3"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:layout_width="28dp"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:layout_height="@dimen/_32sdp"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:background="@color/colorAccent"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:gravity="center"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:text="3"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:textAllCaps="false"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:textColor="@color/textwhite"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:textSize="@dimen/_12sdp"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:textStyle="bold"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:typeface="serif" />&ndash;&gt;-->
+<!--        &lt;!&ndash;            <Button&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:id="@+id/btn4"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:layout_width="28dp"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:layout_height="@dimen/_32sdp"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:background="@color/colorAccent"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:gravity="center"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:text="4"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:textAllCaps="false"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:textColor="@color/textwhite"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:textSize="@dimen/_12sdp"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:textStyle="bold"&ndash;&gt;-->
+<!--        &lt;!&ndash;                android:typeface="serif" />&ndash;&gt;-->
+
+<!--    </LinearLayout>-->
+
+<LinearLayout
+    android:background="@color/colorAccent"
+    android:gravity="left|center"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:weightSum="4">
+
+    <Button
+        android:id="@+id/btnLoadMore1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="@color/colorAccent"
+        android:drawableLeft="@drawable/ic_chevron_left_black_24dp"
+        android:gravity="center"
+        android:text="  Previous     "
+        android:textAllCaps="false"
+        android:textColor="@color/textwhite"
+        android:textSize="@dimen/_12sdp"
+        android:textStyle="bold"
+        android:typeface="serif" />
+<!--    comment by RM -->
+<!--    <TextView-->
+<!--        android:layout_weight="1"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:textStyle="bold"-->
+<!--        android:typeface="serif"-->
+<!--        android:gravity="center"-->
+<!--        android:textSize="@dimen/_10sdp"-->
+<!--        android:textColor="@color/textwhite"/>-->
+<!--    added by RM -->
+
+    <EditText
+        android:id="@+id/enter_page"
+        android:layout_width="130dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:textSize="@dimen/_12sdp"
+        android:textAlignment="center"
+        android:backgroundTint="@color/backgroundcolorwhite"
+        android:hint="Enter Page No."
+        android:gravity="center_horizontal">
+
+    </EditText>
+
+    <Button
+        android:id="@+id/btn1"
+        android:layout_width="64dp"
+        android:layout_height="@dimen/_32sdp"
+        android:layout_weight="1"
+        android:background="@color/colorAccent"
+        android:gravity="center"
+        android:text="Ok"
+        android:textAllCaps="false"
+        android:textColor="@color/textwhite"
+        android:textSize="@dimen/_12sdp"
+        android:textStyle="bold"
+        android:typeface="serif" />
+<!--    End-->
+
+    <Button
+        android:id="@+id/btnLoadMore"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/_40sdp"
+        android:layout_weight="1"
+        android:text="    Next"
+        android:drawableRight="@drawable/ic_chevron_right_black_26dp"
+        android:background="@color/colorAccent"
+        android:textColor="@color/textwhite"
+        android:textStyle="bold"
+        android:textSize="@dimen/_12sdp"
+        android:typeface="serif"
+        android:textAllCaps="false"
+        android:gravity="center"/>
+
+</LinearLayout>
+
+</LinearLayout>

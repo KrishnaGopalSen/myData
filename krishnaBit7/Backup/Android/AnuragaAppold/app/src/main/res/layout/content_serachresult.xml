@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layout_gravity="center|left|top"
+    android:background="@drawable/loginback"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior"
+    tools:context=".HomePackage.SearchResultActivity"
+    tools:showIn="@layout/app_bar_serachresult">
+    <LinearLayout
+        android:layout_marginTop="@dimen/_2sdp"
+        android:orientation="horizontal"
+        android:background="@color/colorAccent"
+        android:layout_width="match_parent"
+        android:gravity="center|left"
+        android:layout_height="@dimen/_30sdp">
+        <TextView
+            android:layout_marginLeft="@dimen/_10sdp"
+            android:id="@+id/txttotalno"
+            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:typeface="serif"
+            android:gravity="center|left"
+            android:textSize="@dimen/_10sdp"
+            android:textColor="@color/textwhite"/>
+        <TextView
+            android:id="@+id/txtpages"
+            android:layout_marginRight="@dimen/_12sdp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:typeface="serif"
+            android:gravity="center|left"
+            android:textSize="@dimen/_10sdp"
+            android:textColor="@color/textwhite"/>
+
+    </LinearLayout>
+<!--    Added By VN to sort on basis of registration date Starts-->
+    <LinearLayout
+        android:layout_marginTop="@dimen/_2sdp"
+        android:orientation="horizontal"
+        android:background="@color/colorAccent"
+        android:layout_width="match_parent"
+        android:gravity="center|left"
+        android:layout_height="@dimen/_30sdp">
+        <EditText
+            android:id="@+id/txt_sort"
+            android:inputType="textMultiLine"
+            android:layout_width="match_parent"
+            android:ems="10"
+            android:text="Sort"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_2sdp"
+            android:layout_marginLeft="@dimen/_14sdp"
+            android:layout_marginRight="@dimen/_5sdp"
+            android:background="@null"
+            android:textSize="@dimen/_14sdp"
+            android:gravity="center|right"
+            android:textColor="@color/color_withe"
+            android:drawableRight="@drawable/ic_expand_more_white_24dp"
+            android:focusable="false"
+            android:typeface="serif"/>
+
+    </LinearLayout>
+<!--    Ends..-->
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_marginTop="@dimen/_2sdp"
+        android:layout_weight="1"
+        android:id="@+id/recycler_viewResult"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:background="@color/colorAccent"
+        android:gravity="left|center"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:weightSum="4">
+
+        <Button
+            android:id="@+id/btnLoadMore1"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/_40sdp"
+            android:text="  Previous     "
+            android:background="@color/colorAccent"
+            android:textColor="@color/textwhite"
+            android:textStyle="bold"
+            android:drawableLeft="@drawable/ic_chevron_left_black_24dp"
+            android:textSize="@dimen/_12sdp"
+            android:typeface="serif"
+            android:textAllCaps="false"
+            android:gravity="center"
+            android:layout_weight="1"/>
+
+        <!--     New Added for Go To Page No. Starts -->
+
+<!--        <TextView-->
+<!--            android:layout_weight="1"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:textStyle="bold"-->
+<!--            android:typeface="serif"-->
+<!--            android:gravity="center"-->
+<!--            android:textSize="@dimen/_10sdp"-->
+<!--            android:textColor="@color/textwhite"/>-->
+
+        <EditText
+            android:id="@+id/enter_page"
+            android:layout_width="130dp"
+            android:layout_height="match_parent"
+            android:textSize="@dimen/_12sdp"
+            android:backgroundTint="@color/backgroundcolorwhite"
+            android:hint="Enter Page No."
+            android:textAlignment="center"
+            android:layout_weight="1"
+            android:gravity="center_horizontal">
+
+        </EditText>
+        <Button
+            android:id="@+id/btnGoToPg"
+            android:layout_width="64dp"
+            android:layout_height="@dimen/_40sdp"
+            android:background="@color/colorAccent"
+            android:gravity="center"
+            android:text="Ok"
+            android:textAllCaps="false"
+            android:textColor="@color/textwhite"
+            android:textSize="@dimen/_12sdp"
+            android:textStyle="bold"
+            android:typeface="serif"
+            android:layout_weight="1"/>
+
+        <!--     New Added for Go To Page No. Ends -->
+        <Button
+            android:id="@+id/btnLoadMore"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/_40sdp"
+            android:text="    Next"
+            android:drawableRight="@drawable/ic_chevron_right_black_26dp"
+            android:background="@color/colorAccent"
+            android:textColor="@color/textwhite"
+            android:textStyle="bold"
+            android:textSize="@dimen/_12sdp"
+            android:typeface="serif"
+            android:textAllCaps="false"
+            android:gravity="center"
+            android:layout_weight="1"/>
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,85 @@
+apply plugin: 'com.android.application'
+//minSdkVersion Changed By VN on 18July23 from 15 to 16
+//targetSdkVersion Changed By VN on 22Aug23 from 32 to 33
+//targetSdkVersion Changed By VN on 10july2024 from 33 to 34
+android {
+    namespace 'com.jashnasolutions.anuragamatrimony'
+    compileSdkVersion 34
+    buildToolsVersion '34.0.0'
+
+    defaultConfig {
+        applicationId "com.jashnasolutions.anuragamatrimony"
+        minSdkVersion 21
+        //noinspection OldTargetApi
+        targetSdkVersion 34
+        versionCode 48
+        versionName "5.9"
+        testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
+        compileOptions.encoding = 'UTF-8'
+        useLibrary 'org.apache.http.legacy'
+        multiDexEnabled true
+    }
+    buildTypes {
+        release {
+            lintOptions {
+                checkReleaseBuilds false
+                // Or, if you prefer, you can continue to check for errors in release builds,
+                // but continue the build even when errors are found:
+                abortOnError false
+            }
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    packagingOptions {
+        exclude 'META-INF/DEPENDENCIES'
+    }
+
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+//    androidTestImplementation('com.android.support.test.espresso:espresso-core:2.2.2', {
+//        exclude group: 'com.android.support', module: 'support-annotations'
+//    })
+    //noinspection GradleCompatible
+    implementation 'androidx.appcompat:appcompat:1.7.1'
+    implementation 'androidx.constraintlayout:constraintlayout:2.2.1'
+//    implementation 'com.google.android.material:material:1.0.0'
+    implementation 'androidx.legacy:legacy-support-v4:1.0.0'
+    testImplementation 'junit:junit:4.13.2'
+    implementation project(':library')
+    androidTestImplementation 'androidx.test.ext:junit:1.2.1'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.6.1'
+    implementation 'com.intuit.sdp:sdp-android:1.0.5'
+    implementation 'com.flaviofaria:kenburnsview:1.0.7'
+    implementation 'androidx.percentlayout:percentlayout:1.0.0'
+//    implementation 'com.github.florent37:arclayout:1.0.3'
+    implementation 'androidx.cardview:cardview:1.0.0'
+//    implementation 'com.google.android.gms:play-services-auth:16.0.1'
+    implementation 'com.android.volley:volley:1.2.1'
+    implementation 'com.squareup.picasso:picasso:2.5.2'
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'net.gotev:uploadservice:2.1'
+    implementation 'org.jsoup:jsoup:1.13.1'
+
+//    implementation 'com.google.firebase:firebase-messaging:23.2.1'
+    implementation 'com.google.firebase:firebase-messaging:24.1.1'
+//    implementation 'com.google.android.gms:play-services-auth:16.0.1'
+    implementation 'com.google.android.gms:play-services-auth:21.3.0'
+//    implementation 'com.google.firebase:firebase-core:21.1.1'
+    implementation 'com.google.firebase:firebase-core:21.1.1'
+//    implementation 'com.google.android.gms:play-services-ads:15.0.1'
+//    implementation 'com.google.android.gms:play-services-ads:22.2.0'
+
+//    Added by RM 3 feb 23
+    implementation 'org.apache.httpcomponents:httpcore:4.4.16'
+    //noinspection DuplicatePlatformClasses
+    implementation 'org.apache.httpcomponents:httpclient:4.5.14'
+//    End
+
+    //Add dependency for App Update --Changed version on 19-jun 24 from 2.0.1 to 2.1.0
+    implementation 'com.google.android.play:app-update:2.1.0'
+
+}
+apply plugin: 'com.google.gms.google-services'

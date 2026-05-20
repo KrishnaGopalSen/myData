@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_viewProfile"
+            android:icon="@drawable/ic_person_black_24dp"
+            android:title="@string/title_menu" />
+
+        <item
+            android:id="@+id/nav_search"
+            android:icon="@drawable/ic_search_black_24dp"
+            android:title="@string/title_search" />
+        <!--<item-->
+            <!--android:id="@+id/nav_searchbyid"-->
+            <!--android:icon="@drawable/usersearchicon"-->
+            <!--android:title="Search by Profile Id" />-->
+        <item
+            android:id="@+id/nav_messageBox"
+            android:icon="@drawable/ic_message_black_24dp"
+            android:title="Message Box" />
+        <item
+            android:id="@+id/nav_mysaveSerach"
+            android:icon="@drawable/ic_save_black_24dp"
+            android:title="My Saved Search" />
+        <item
+            android:id="@+id/nav_mymembership"
+            android:icon="@drawable/ic_card_membership_black_24dp"
+            android:title="Membership" />
+        <item
+            android:id="@+id/menu_memb"
+            app:iconTint="@color/colorPrimary"
+            app:actionLayout="@layout/menu_counter1"
+            app:showAsAction="ifRoom"
+            tools:ignore="MenuTitle" />
+
+        <item
+            android:id="@+id/nav_addphoto"
+            android:icon="@drawable/ic_add_a_photo_black_24dp"
+            android:title="Photos" />
+
+
+        <item
+            android:id="@+id/nav_Horoscope"
+            android:icon="@drawable/ic_stars_black_24dp"
+            android:title="Horoscope" />
+<!--        Commented By VN 17July23 to Remove Add Document Page-->
+
+<!--        <item-->
+<!--            android:id="@+id/nav_Addressidproof"-->
+<!--            android:icon="@drawable/ic_library_add_black_24dp"-->
+<!--            android:title="Address &amp; ID Proof" />-->
+
+        <item
+            android:id="@+id/menu_task"
+            app:iconTint="@color/colorPrimary"
+            app:actionLayout="@layout/menu_counter1"
+            app:showAsAction="ifRoom"
+            tools:ignore="MenuTitle" />
+        <item
+            android:id="@+id/nav_shotlist"
+            android:icon="@drawable/ic_playlist_add_check_black_24dp"
+            android:title="Shortlisted Profiles" />
+        <item
+            android:id="@+id/nav_adminsuggest"
+            android:icon="@drawable/ic_account_circle_black_24dp"
+            android:title="Profile Suggested by admin" />
+        <item
+            android:id="@+id/nav_priphoto"
+            android:icon="@drawable/ic_warning_black_24dp"
+            android:title="Photo Privacy" />
+
+        <item
+            android:id="@+id/nav_photorequst"
+            android:icon="@drawable/ic_photo_album_black_24dp"
+            android:title="View Photo Request" />
+        <item
+            android:id="@+id/nav_ViewedContacts"
+            android:icon="@drawable/ic_contacts_black_24dp"
+            android:title="Viewed Contacts" />
+
+        <item
+            android:id="@+id/nav_deleteMeProfile"
+            android:icon="@drawable/ic_delete_black_24dp"
+            android:title="Delete My Profile" />
+        <item
+            android:id="@+id/nav_changepassword"
+            android:icon="@drawable/ic_lock_outline_black_24dp"
+            android:title="Change Password" />
+    </group>
+
+    <!--<item android:title="Manage My Forms">-->
+        <!--<menu>-->
+            <!---->
+
+        <!--</menu>-->
+    <!--</item>-->
+
+</menu>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/menu_memb"
+            app:iconTint="@color/colorPrimary"
+            app:actionLayout="@layout/menu_counter1"
+            app:showAsAction="ifRoom"
+            tools:ignore="MenuTitle" />
+        <item
+            android:id="@+id/nav_login"
+            android:icon="@drawable/ic_person_black_24dp"
+            android:title="Login/Registration" />
+
+        <item
+            android:id="@+id/nav_Aboutus"
+            android:icon="@drawable/ic_person_black_24dp"
+            android:title="About us" />
+
+        <item
+            android:id="@+id/nav_Membership"
+            android:icon="@drawable/ic_card_membership_black_24dp"
+            android:title=" Membership" />
+        <item
+            android:id="@+id/nav_Payment"
+            android:icon="@drawable/ic_payment_black_24dp"
+            android:title="Payment" />
+        <item
+            android:id="@+id/nav_RefundCancellation"
+            android:icon="@drawable/ic_library_add_black_24dp"
+            android:title="Refund &amp; Cancellation" />
+
+        <item
+            android:id="@+id/menu_task"
+            app:iconTint="@color/colorPrimary"
+            app:actionLayout="@layout/menu_counter1"
+            app:showAsAction="ifRoom"
+            tools:ignore="MenuTitle" />
+        <item
+            android:id="@+id/nav_Contactus"
+            android:icon="@drawable/ic_contacts_black_24dp"
+            android:title="Contact us" />
+        <item
+            android:id="@+id/nav_SuccessStory"
+            android:icon="@drawable/ic_save_black_24dp"
+            android:title="Success Story" />
+        <item
+            android:id="@+id/nav_PostSuccessStory"
+            android:icon="@drawable/ic_save_black_24dp"
+            android:title="Post your Success Story" />
+
+        <item
+            android:id="@+id/nav_DeliveryPolicy"
+            android:icon="@drawable/ic_storage_black_24dp"
+            android:title="Delivery Policy" />
+        <item
+            android:id="@+id/nav_AbuseCategory"
+            android:icon="@drawable/ic_playlist_add_check_black_24dp"
+            android:title="Abuse Category" />
+        <item
+            android:id="@+id/nav_PrivacyPolicy"
+            android:icon="@drawable/ic_import_contacts_black_24dp"
+            android:title="Privacy Policy" />
+    </group>
+
+</menu>

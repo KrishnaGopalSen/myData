@@ -1,0 +1,3298 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/loginback"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior"
+    tools:context=".HomePackage.ViewProfile"
+    tools:showIn="@layout/app_bar_viewprofile">
+<!--commented  n added by Rm 19 oct for partner  pref tab text-->
+<!--    <com.google.android.material.bottomnavigation.BottomNavigationView-->
+<!--        android:id="@+id/navigation"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_gravity="bottom"-->
+<!--        android:background="?android:attr/windowBackground"-->
+<!--        app:itemIconTint="@color/bnv_tab_item_foreground"-->
+<!--        app:itemBackground="@color/colorAccent"-->
+<!--        android:foreground="?attr/selectableItemBackground"-->
+<!--        app:itemTextColor="@color/bnv_tab_item_foreground"-->
+<!--        app:menu="@menu/bootamnavigation" />-->
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/navigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="?android:attr/windowBackground"
+        app:itemIconTint="@color/bnv_tab_item_foreground"
+        app:itemBackground="@color/colorAccent"
+        android:foreground="?attr/selectableItemBackground"
+        app:itemTextColor="@color/bnv_tab_item_foreground"
+        app:itemTextAppearanceActive="@style/BottomNavigationViewTextStyle"
+        app:itemTextAppearanceInactive="@style/BottomNavigationViewTextStyle"
+        app:menu="@menu/bootamnavigation" />
+
+<!--End-->
+
+    <LinearLayout
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+    <androidx.core.widget.NestedScrollView
+        app:layout_behavior="@string/appbar_scrolling_view_behavior"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_350sdp"
+        android:background="@drawable/loginback">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            tools:ignore="MissingConstraints">
+
+            <LinearLayout
+            android:id="@+id/linearAboutMe"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="@dimen/_2sdp"
+                app:cardBackgroundColor="@color/backgroundcolorwhite"
+                app:cardCornerRadius="@dimen/_2sdp"
+                app:cardElevation="@dimen/_2sdp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/backgroundcolorwhite"
+                    android:orientation="vertical">
+
+                    <!--<LinearLayout-->
+                        <!--android:id="@+id/linearpersonalnotes"-->
+                        <!--android:layout_width="52dp"-->
+                        <!--android:layout_height="@dimen/_25sdp"-->
+                        <!--android:layout_marginRight="@dimen/_5sdp"-->
+                        <!--android:background="@color/colorAccent"-->
+                        <!--android:gravity="center"-->
+                        <!--android:orientation="horizontal">-->
+
+                        <!--<TextView-->
+                            <!--android:layout_width="@dimen/_20sdp"-->
+                            <!--android:layout_height="@dimen/_20sdp"-->
+                            <!--android:layout_centerInParent="true"-->
+                            <!--android:drawableRight="@drawable/ic_speaker_notes_black_24dp"-->
+                            <!--android:drawableTint="#ffffff"-->
+                            <!--android:gravity="center"-->
+                            <!--android:textAppearance="?android:attr/textAppearanceMedium" />-->
+
+                        <!--&lt;!&ndash;<TextView&ndash;&gt;-->
+                        <!--&lt;!&ndash;android:layout_marginLeft="@dimen/_5sdp"&ndash;&gt;-->
+                        <!--&lt;!&ndash;android:layout_width="@dimen/_79sdp"&ndash;&gt;-->
+                        <!--&lt;!&ndash;android:layout_height="wrap_content"&ndash;&gt;-->
+                        <!--&lt;!&ndash;android:textAppearance="?android:attr/textAppearanceMedium"&ndash;&gt;-->
+                        <!--&lt;!&ndash;android:text="Personal Notes"&ndash;&gt;-->
+                        <!--&lt;!&ndash;android:gravity="center"&ndash;&gt;-->
+                        <!--&lt;!&ndash;android:drawableTint="#ffffff"&ndash;&gt;-->
+                        <!--&lt;!&ndash;android:layout_centerInParent="true"&ndash;&gt;-->
+                        <!--&lt;!&ndash;android:textSize="@dimen/_10sdp"&ndash;&gt;-->
+                        <!--&lt;!&ndash;android:textStyle="bold"&ndash;&gt;-->
+                        <!--&lt;!&ndash;android:typeface="serif"&ndash;&gt;-->
+                        <!--&lt;!&ndash;android:textColor="@color/textwhite"/>&ndash;&gt;-->
+                    <!--</LinearLayout>-->
+
+                    <LinearLayout
+                        android:gravity="left|center"
+                        android:orientation="horizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="@dimen/_22sdp"
+                            android:layout_marginLeft="@dimen/_4sdp"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:gravity="center|left|top"
+                            android:text="@string/hint_gen"
+                            android:textColor="@color/colorAccent"
+                            android:textSize="@dimen/_15sdp"
+                            android:textStyle="normal"
+                            android:typeface="serif" />
+
+                        <LinearLayout
+                            android:layout_weight="1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="@dimen/_1sdp"/>
+
+                        <LinearLayout
+                            android:id="@+id/linearPhotoRequest"
+                            android:layout_width="@dimen/_120sdp"
+                            android:layout_height="@dimen/_25sdp"
+                            android:layout_marginRight="@dimen/_5sdp"
+                            android:gravity="center"
+                            android:background="@color/colorAccent"
+                            android:orientation="horizontal">
+                            <TextView
+                                android:layout_width="@dimen/_20sdp"
+                                android:layout_height="@dimen/_20sdp"
+                                android:textAppearance="?android:attr/textAppearanceMedium"
+                                android:gravity="center"
+                                android:drawableTint="#ffffff"
+                                android:drawableRight="@drawable/ic_image_black_24dp"
+                                android:layout_centerInParent="true"/>
+
+                            <TextView
+                                android:layout_marginLeft="@dimen/_5sdp"
+                                android:layout_width="@dimen/_79sdp"
+                                android:layout_height="wrap_content"
+                                android:textAppearance="?android:attr/textAppearanceMedium"
+                                android:text="Photo Request"
+                                android:gravity="center"
+                                android:drawableTint="#ffffff"
+                                android:layout_centerInParent="true"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif"
+                                android:textColor="@color/textwhite"/>
+
+                        </LinearLayout>
+<!--                        <LinearLayout-->
+<!--                            android:id="@+id/linearpersonalnotes"-->
+<!--                            android:layout_width="52dp"-->
+<!--                            android:layout_height="@dimen/_25sdp"-->
+<!--                            android:layout_marginRight="@dimen/_5sdp"-->
+<!--                            android:background="@color/colorAccent"-->
+<!--                            android:gravity="center"-->
+<!--                            android:orientation="horizontal">-->
+
+<!--                            <TextView-->
+<!--                                android:layout_width="@dimen/_20sdp"-->
+<!--                                android:layout_height="@dimen/_20sdp"-->
+<!--                                android:layout_centerInParent="true"-->
+<!--                                android:drawableRight="@drawable/ic_speaker_notes_black_24dp"-->
+<!--                                android:drawableTint="#ffffff"-->
+<!--                                android:gravity="center"-->
+<!--                                android:textAppearance="?android:attr/textAppearanceMedium" />-->
+
+<!--                            &lt;!&ndash;<TextView&ndash;&gt;-->
+<!--                            &lt;!&ndash;android:layout_marginLeft="@dimen/_5sdp"&ndash;&gt;-->
+<!--                            &lt;!&ndash;android:layout_width="@dimen/_79sdp"&ndash;&gt;-->
+<!--                            &lt;!&ndash;android:layout_height="wrap_content"&ndash;&gt;-->
+<!--                            &lt;!&ndash;android:textAppearance="?android:attr/textAppearanceMedium"&ndash;&gt;-->
+<!--                            &lt;!&ndash;android:text="Personal Notes"&ndash;&gt;-->
+<!--                            &lt;!&ndash;android:gravity="center"&ndash;&gt;-->
+<!--                            &lt;!&ndash;android:drawableTint="#ffffff"&ndash;&gt;-->
+<!--                            &lt;!&ndash;android:layout_centerInParent="true"&ndash;&gt;-->
+<!--                            &lt;!&ndash;android:textSize="@dimen/_10sdp"&ndash;&gt;-->
+<!--                            &lt;!&ndash;android:textStyle="bold"&ndash;&gt;-->
+<!--                            &lt;!&ndash;android:typeface="serif"&ndash;&gt;-->
+<!--                            &lt;!&ndash;android:textColor="@color/textwhite"/>&ndash;&gt;-->
+<!--                        </LinearLayout>-->
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_marginTop="@dimen/_1sdp"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_1sdp"
+                        android:background="@color/colorPrimary"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/_4sdp"
+                        android:layout_marginTop="@dimen/_6sdp"
+                        android:background="@android:color/transparent"
+                        android:orientation="vertical">
+                        <LinearLayout
+                            android:visibility="gone"
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="Account Type "
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/txtmembership"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_mStatus"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif"
+                                tools:ignore="HardcodedText" />
+
+                            <TextView
+                                android:id="@+id/v_txtmstatus"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif"
+                                tools:ignore="TextViewEdits" />
+                        </LinearLayout>
+                        <LinearLayout
+                            android:id="@+id/linear2"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="Have Children  "
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/vP_txtchild"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=" "
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif"
+                                tools:ignore="HardcodedText,TextViewEdits" />
+                            <TextView
+                                android:id="@+id/vP_txtchild1"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=" "
+                                android:textColor="@color/fontText"
+                                android:textSize=   "@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_Height"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtheight"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_PhysicalStatus"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtphystatus"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_livlocation"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_livingloc"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="Profile Created By"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/profileby"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="Last login "
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/txtlastlogin"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_marginBottom="@dimen/_3sdp"
+                            android:layout_weight="1"
+                            android:background="@android:color/transparent"
+                            android:gravity="center|left|top"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_abooutme"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_aboutme"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=""
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="@dimen/_2sdp"
+                app:cardBackgroundColor="@color/backgroundcolorwhite"
+                app:cardCornerRadius="@dimen/_2sdp"
+                app:cardElevation="@dimen/_2sdp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/backgroundcolorwhite"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/_22sdp"
+                        android:layout_marginLeft="@dimen/_4sdp"
+                        android:layout_marginTop="@dimen/_8sdp"
+                        android:gravity="center|left|top"
+                        android:text="@string/hint_relisocial"
+                        android:textColor="@color/colorback"
+                        android:textSize="@dimen/_15sdp"
+                        android:textStyle="normal"
+                        android:typeface="serif" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/_4sdp"
+                        android:layout_marginTop="@dimen/_6sdp"
+                        android:background="@android:color/transparent"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_mothertone"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtmTone"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_Subcaste"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtsubcast"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_SubSect"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtsubsect"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_DOB"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtDOB"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_age"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtUserAge"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_TOB"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtDOBtime"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_PoB"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtDOBplace"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_Gotra"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtgotram"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_Star"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtstar"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_Rashi"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtrashi"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_Paada"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtpaada"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_marginBottom="@dimen/_3sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="Horoscope match"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtHoroscope"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/colorAccent"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+<!-- commented by RM when change view horoscope to cick here
+    and call horo webview  -->
+<!--                            <TextView-->
+<!--                                android:id="@+id/view_Horoscope"-->
+<!--                                android:inputType="textMultiLine"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:gravity="center"-->
+<!--                                android:layout_marginLeft="@dimen/_13sdp"-->
+<!--                                android:text="View Horoscope"-->
+<!--                                android:visibility="gone"-->
+<!--                                android:textColor="@color/colorAccent"-->
+<!--                                android:textSize="@dimen/_11sdp"-->
+<!--                                android:textStyle="normal"-->
+<!--                                android:typeface="serif"  />-->
+
+<!--                            End-->
+                        </LinearLayout>
+
+<!--                        Added by RM 31-july-23 for call horo webview-->
+                        <LinearLayout
+                            android:id="@+id/LLWebViewHoro"
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_marginBottom="@dimen/_3sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="View horoscope"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtWebViewHoroscope"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="Click here"
+                                android:textColor="@color/colorAccent"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/view_Horoscope"-->
+<!--                                android:inputType="textMultiLine"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:gravity="center"-->
+<!--                                android:layout_marginLeft="@dimen/_13sdp"-->
+<!--                                android:text="View Horoscope"-->
+<!--                                android:visibility="gone"-->
+<!--                                android:textColor="@color/colorAccent"-->
+<!--                                android:textSize="@dimen/_11sdp"-->
+<!--                                android:textStyle="normal"-->
+<!--                                android:typeface="serif"  />-->
+                        </LinearLayout>
+
+                        <!--                        End-->
+
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="@dimen/_2sdp"
+                card_view:cardBackgroundColor="@color/backgroundcolorwhite"
+                card_view:cardCornerRadius="@dimen/_2sdp"
+                card_view:cardElevation="@dimen/_2sdp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/backgroundcolorwhite"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/_22sdp"
+                        android:layout_marginLeft="@dimen/_4sdp"
+                        android:layout_marginTop="@dimen/_8sdp"
+                        android:gravity="center|left|top"
+                        android:text="@string/hint_prolife"
+                        android:textColor="@color/colorback"
+                        android:textSize="@dimen/_15sdp"
+                        android:textStyle="normal"
+                        android:typeface="serif" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_1sdp"
+                        android:background="@color/colorPrimary"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/_4sdp"
+                        android:layout_marginTop="@dimen/_6sdp"
+                        android:background="@android:color/transparent"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_Education"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txteduction"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_eduDetail"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txteductionDet"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=""
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_Occupation"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtoccuption"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_OccutDeti"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtoccuptionDet"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=""
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_empin"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtEmpIn"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_marginBottom="@dimen/_3sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_annuIncom"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtanuuicome"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="@dimen/_2sdp"
+                card_view:cardBackgroundColor="@color/backgroundcolorwhite"
+                card_view:cardCornerRadius="@dimen/_2sdp"
+                card_view:cardElevation="@dimen/_2sdp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/_10sdp"
+                    android:background="@color/backgroundcolorwhite"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/_22sdp"
+                        android:layout_marginLeft="@dimen/_4sdp"
+                        android:layout_marginTop="@dimen/_8sdp"
+                        android:gravity="center|left|top"
+                        android:text="@string/hint_Appearance"
+                        android:textColor="@color/colorback"
+                        android:textSize="@dimen/_15sdp"
+                        android:textStyle="normal"
+                        android:typeface="serif" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_1sdp"
+                        android:background="@color/colorPrimary"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/_4sdp"
+                        android:layout_marginTop="@dimen/_6sdp"
+                        android:background="@android:color/transparent"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_BodyType"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtbodytype"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_Weight"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtwt"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_Complexion"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtcomplesx"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_BloodGroup"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtboaadgroup"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_EatingHabits"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txteatingHab"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_Smoke"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtsmoke"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_Drink"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtdrink"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_Hobbies"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txthobbies"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=""
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_marginBottom="@dimen/_80sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center|left|top"
+                            android:background="@android:color/transparent"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="@dimen/_125sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text="@string/hint_Interests"
+                                android:textColor="@color/fontTextblack"
+                                android:textSize="@dimen/_10sdp"
+                                android:textStyle="bold"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                            <TextView
+                                android:id="@+id/v_txtInterests"
+                                android:inputType="textMultiLine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=""
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_11sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/linearFD"
+                android:layout_gravity="center_vertical"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <androidx.cardview.widget.CardView
+                    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_margin="@dimen/_2sdp"
+                    card_view:cardBackgroundColor="@color/backgroundcolorwhite"
+                    card_view:cardCornerRadius="@dimen/_2sdp"
+                    card_view:cardElevation="@dimen/_2sdp">
+
+                    <LinearLayout
+                        android:layout_marginBottom="@dimen/_10sdp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/backgroundcolorwhite"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="@dimen/_22sdp"
+                            android:layout_marginLeft="@dimen/_4sdp"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:gravity="center|left|top"
+                            android:text="@string/hint_FamilyDetails"
+                            android:textColor="@color/colorback"
+                            android:textSize="@dimen/_15sdp"
+                            android:textStyle="normal"
+                            android:typeface="serif" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_1sdp"
+                            android:background="@color/colorPrimary"/>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/_4sdp"
+                            android:layout_marginTop="@dimen/_6sdp"
+                            android:background="@android:color/transparent"
+                            android:orientation="vertical">
+
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_2sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="@string/hint_FamilyValues"
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:layout_width="@dimen/_10sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=":"
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/v_familyvalue"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_2sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="@string/hint_FamilyStatus"
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:layout_width="@dimen/_10sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=":"
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/v_familystatus"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_2sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="@string/hint_FamilyType"
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:layout_width="@dimen/_10sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=":"
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/v_familytype"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_2sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="@string/hint_AncestralOrigin"
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:layout_width="@dimen/_10sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=":"
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/v_ancestral"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=" "
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_2sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="@string/hint_fatOccup"
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:layout_width="@dimen/_10sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=":"
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/v_fatherOcc"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=""
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_2sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="@string/hint_motherOcc"
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:layout_width="@dimen/_10sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=":"
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/v_motherOcc"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=""
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_2sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="@string/hint_fatherlivst"
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:layout_width="@dimen/_10sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=":"
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/v_fatherlivs"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=""
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_2sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="@string/hint_motherlivst"
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:layout_width="@dimen/_10sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=":"
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/v_motherlivs"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=""
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_2sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="@string/hint_elderbro"
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:layout_width="@dimen/_10sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=":"
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/v_NoelderBro"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=""
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_2sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="@string/hint_eldersis"
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:layout_width="@dimen/_10sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=":"
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/v_NoelderSis"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=""
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_2sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="@string/hint_yangbro"
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:layout_width="@dimen/_10sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=":"
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/v_NoYbrother"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=""
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_2sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="@string/hint_yangsis"
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:layout_width="@dimen/_10sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=":"
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/v_NoYsister"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=""
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_2sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="@string/hint_bromerg"
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:layout_width="@dimen/_10sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=":"
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/v_NobrotherMag"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=""
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_2sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="@string/hint_nosismerg"
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:layout_width="@dimen/_10sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=":"
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/v_NosisterMag"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=""
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_2sdp"
+                                android:layout_marginBottom="@dimen/_80sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="@string/hint_aboutfam"
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/v_aboutF"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=""
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif"/>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/linearPP"
+                android:layout_gravity="center_vertical"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <androidx.cardview.widget.CardView
+                    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_margin="@dimen/_2sdp"
+                    card_view:cardBackgroundColor="@color/backgroundcolorwhite"
+                    card_view:cardCornerRadius="@dimen/_2sdp"
+                    card_view:cardElevation="@dimen/_2sdp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/_10sdp"
+                        android:background="@color/backgroundcolorwhite"
+                        android:orientation="vertical">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="@dimen/_22sdp"
+                            android:layout_marginLeft="@dimen/_4sdp"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:gravity="center|left|top"
+                            android:text="@string/hint_partnerprefer"
+                            android:textColor="@color/colorback"
+                            android:textSize="@dimen/_15sdp"
+                            android:textStyle="normal"
+                            android:typeface="serif" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_1sdp"
+                            android:background="@color/colorPrimary"/>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/_4sdp"
+                            android:layout_marginTop="@dimen/_6sdp"
+                            android:background="@android:color/transparent"
+                            android:orientation="vertical">
+
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_2sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="Age between  "
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:layout_width="@dimen/_10sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=":"
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/vP_txtages"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left|top"
+                                    android:text=""
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_6sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="Marital Status  "
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/vP_txtmstatus"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=""
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_6sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="Height between  "
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/vP_txtheght"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=""
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+
+
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_6sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="Sub Caste  "
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/vP_txtsubcaste"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=""
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_6sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="Sub Sect  "
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/vP_txtsubsect"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=""
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_6sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="Education  "
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/vP_txtedus"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=""
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_6sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="Occupation  "
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/vP_txtoccus"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=""
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_6sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="Employed in  "
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/vP_txtemp"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=""
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_6sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="Country Living in "
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_10sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <TextView
+                                android:layout_width="@dimen/_10sdp"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:text=":"
+                                android:textColor="@color/fontText"
+                                android:textSize="@dimen/_12sdp"
+                                android:textStyle="normal"
+                                android:typeface="serif" />
+
+                                <TextView
+                                    android:id="@+id/vP_txtcuntry"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=""
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_marginTop="@dimen/_8sdp"
+                                android:layout_marginBottom="@dimen/_90sdp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center|left|top"
+                                android:background="@android:color/transparent"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="@dimen/_125sdp"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text="Expectation "
+                                    android:textColor="@color/fontTextblack"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="bold"
+                                    android:typeface="serif" />
+
+                                <!--<TextView-->
+                                <!--android:layout_width="@dimen/_10sdp"-->
+                                <!--android:layout_height="wrap_content"-->
+                                <!--android:gravity="center|left"-->
+                                <!--android:text=":"-->
+                                <!--android:textColor="@color/fontText"-->
+                                <!--android:textSize="@dimen/_12sdp"-->
+                                <!--android:textStyle="normal"-->
+                                <!--android:typeface="serif" />-->
+
+                                <TextView
+                                    android:layout_marginTop="@dimen/_3sdp"
+                                    android:id="@+id/vP_txtExtion"
+                                    android:inputType="textMultiLine"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center|left"
+                                    android:text=""
+                                    android:textColor="@color/fontText"
+                                    android:textSize="@dimen/_11sdp"
+                                    android:textStyle="normal"
+                                    android:typeface="serif" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/navigationaButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_gravity="bottom"
+        android:background="?android:attr/windowBackground"
+        app:itemIconTint="@color/bnv_tab_item_foreground1"
+        app:itemBackground="@color/colorPrimary"
+        android:foreground="?attr/selectableItemBackground"
+        app:itemTextColor="@color/bnv_tab_item_foreground1"
+        app:menu="@menu/bottomnavigationviewmenupat" />
+    </LinearLayout>
+    <!--<LinearLayout-->
+        <!--android:gravity="center"-->
+        <!--android:layout_width="match_parent"-->
+        <!--android:layout_marginBottom="@dimen/_10sdp"-->
+        <!--android:layout_height="@dimen/_65sdp"-->
+        <!--android:background="@drawable/loginback"-->
+        <!--android:weightSum="4"-->
+        <!--android:orientation="horizontal">-->
+        <!--<LinearLayout-->
+            <!--android:id="@+id/linearShortlist"-->
+            <!--android:orientation="horizontal"-->
+            <!--android:gravity="center"-->
+            <!--android:layout_width="match_parent"-->
+            <!--android:layout_height="wrap_content"-->
+            <!--android:background="@android:color/transparent"-->
+            <!--android:layout_weight="1">-->
+            <!--<android.support.v7.widget.CardView-->
+                <!--xmlns:card_view="http://schemas.android.com/apk/res-auto"-->
+                <!--android:layout_width="wrap_content"-->
+                <!--android:layout_height="wrap_content"-->
+                <!--android:gravity="center"-->
+                <!--android:background="@android:color/transparent"-->
+                <!--card_view:cardCornerRadius="@dimen/_2sdp">-->
+                <!--<LinearLayout-->
+                    <!--android:id="@+id/linsShortlisted"-->
+                    <!--android:layout_width="match_parent"-->
+                    <!--android:layout_height="match_parent"-->
+                    <!--android:gravity="center"-->
+                    <!--android:background="@color/colorPrimary"-->
+                    <!--android:orientation="vertical">-->
+                    <!--<LinearLayout-->
+                        <!--android:layout_margin="@dimen/_2sdp"-->
+                        <!--android:layout_width="match_parent"-->
+                        <!--android:layout_height="match_parent"-->
+                        <!--android:gravity="center"-->
+                        <!--android:background="@color/backgroundcolorwhite"-->
+                        <!--android:orientation="vertical">-->
+
+                    <!--<ImageView-->
+                        <!--android:id="@+id/img_shotlist"-->
+                        <!--android:layout_marginTop="@dimen/_2sdp"-->
+                        <!--android:layout_width="@dimen/_27sdp"-->
+                        <!--android:layout_height="@dimen/_27sdp"-->
+                        <!--android:background="@drawable/ic_check_black_24dp"-->
+                        <!--android:backgroundTint="@color/colormenu"-->
+                        <!--tools:ignore="VectorDrawableCompat"-->
+                        <!--android:scaleType="fitXY"/>-->
+
+                    <!--<TextView-->
+                        <!--android:layout_marginTop="@dimen/_4sdp"-->
+                        <!--android:layout_marginBottom="@dimen/_5sdp"-->
+                        <!--android:layout_width="@dimen/_65sdp"-->
+                        <!--android:layout_height="wrap_content"-->
+                        <!--android:gravity="center"-->
+                        <!--android:text="Shortlist\nProfile"-->
+                        <!--android:textColor="@color/fontText"-->
+                        <!--android:textSize="@dimen/_9sdp"-->
+                        <!--android:textStyle="bold"-->
+                        <!--android:typeface="serif" />-->
+                    <!--</LinearLayout>-->
+                <!--</LinearLayout>-->
+            <!--</android.support.v7.widget.CardView>-->
+        <!--</LinearLayout>-->
+
+        <!--<LinearLayout-->
+            <!--android:id="@+id/linearexpreesIntrest"-->
+            <!--android:orientation="horizontal"-->
+            <!--android:gravity="center"-->
+            <!--android:layout_width="match_parent"-->
+            <!--android:layout_height="wrap_content"-->
+            <!--android:background="@android:color/transparent"-->
+            <!--android:layout_weight="1">-->
+            <!--<android.support.v7.widget.CardView-->
+                <!--xmlns:card_view="http://schemas.android.com/apk/res-auto"-->
+                <!--android:layout_width="wrap_content"-->
+                <!--android:layout_height="wrap_content"-->
+                <!--android:gravity="center"-->
+                <!--android:background="@android:color/transparent"-->
+                <!--card_view:cardCornerRadius="@dimen/_2sdp">-->
+
+                <!--<LinearLayout-->
+                    <!--android:id="@+id/linsExpressInt"-->
+                    <!--android:layout_width="match_parent"-->
+                    <!--android:layout_height="match_parent"-->
+                    <!--android:gravity="center"-->
+                    <!--android:background="@color/colorPrimary"-->
+                    <!--android:orientation="vertical">-->
+                    <!--<LinearLayout-->
+                        <!--android:layout_margin="@dimen/_2sdp"-->
+                        <!--android:layout_width="match_parent"-->
+                        <!--android:layout_height="match_parent"-->
+                        <!--android:gravity="center"-->
+                        <!--android:background="@color/backgroundcolorwhite"-->
+                        <!--android:orientation="vertical">-->
+
+                        <!--<ImageView-->
+                            <!--android:id="@+id/img_ExpressInt"-->
+                            <!--android:layout_marginTop="@dimen/_2sdp"-->
+                            <!--android:layout_width="@dimen/_25sdp"-->
+                            <!--android:layout_height="@dimen/_25sdp"-->
+                            <!--android:background="@drawable/ic_favorite_black_24dp"-->
+                            <!--android:backgroundTint="@color/colormenu"-->
+                            <!--tools:ignore="VectorDrawableCompat"-->
+                            <!--android:scaleType="fitXY"/>-->
+
+                        <!--<TextView-->
+                            <!--android:layout_marginTop="@dimen/_4sdp"-->
+                            <!--android:layout_marginBottom="@dimen/_5sdp"-->
+                            <!--android:layout_width="@dimen/_65sdp"-->
+                            <!--android:layout_height="wrap_content"-->
+                            <!--android:gravity="center"-->
+                            <!--android:text="Express\nInterest"-->
+                            <!--android:textColor="@color/fontText"-->
+                            <!--android:textSize="@dimen/_9sdp"-->
+                            <!--android:textStyle="bold"-->
+                            <!--android:typeface="serif" />-->
+                    <!--</LinearLayout>-->
+                <!--</LinearLayout>-->
+            <!--</android.support.v7.widget.CardView>-->
+        <!--</LinearLayout>-->
+
+        <!--<LinearLayout-->
+            <!--android:orientation="horizontal"-->
+            <!--android:gravity="center"-->
+            <!--android:layout_width="match_parent"-->
+            <!--android:layout_height="wrap_content"-->
+            <!--android:background="@android:color/transparent"-->
+            <!--android:layout_weight="1">-->
+            <!--<android.support.v7.widget.CardView-->
+                <!--xmlns:card_view="http://schemas.android.com/apk/res-auto"-->
+                <!--android:layout_width="wrap_content"-->
+                <!--android:layout_height="wrap_content"-->
+                <!--android:gravity="center"-->
+                <!--android:background="@android:color/transparent"-->
+                <!--card_view:cardCornerRadius="@dimen/_2sdp">-->
+
+                <!--<LinearLayout-->
+                    <!--android:id="@+id/linearsendmessges"-->
+                    <!--android:layout_width="match_parent"-->
+                    <!--android:layout_height="wrap_content"-->
+                    <!--android:gravity="center"-->
+                    <!--android:background="@color/colorPrimary"-->
+                    <!--android:orientation="vertical">-->
+                    <!--<LinearLayout-->
+                        <!--android:layout_margin="@dimen/_2sdp"-->
+                        <!--android:layout_width="match_parent"-->
+                        <!--android:layout_height="match_parent"-->
+                        <!--android:gravity="center"-->
+                        <!--android:background="@color/backgroundcolorwhite"-->
+                        <!--android:orientation="vertical">-->
+
+                        <!--<ImageView-->
+                            <!--android:id="@+id/img_Sendmeg"-->
+                            <!--android:layout_marginTop="@dimen/_2sdp"-->
+                            <!--android:layout_width="@dimen/_25sdp"-->
+                            <!--android:layout_height="@dimen/_25sdp"-->
+                            <!--android:background="@drawable/ic_mail_black_24dp"-->
+                            <!--android:backgroundTint="@color/colormenu"-->
+                            <!--tools:ignore="VectorDrawableCompat"-->
+                            <!--android:scaleType="fitXY"/>-->
+
+                        <!--<TextView-->
+                            <!--android:layout_marginTop="@dimen/_4sdp"-->
+                            <!--android:layout_marginBottom="@dimen/_5sdp"-->
+                            <!--android:layout_width="@dimen/_65sdp"-->
+                            <!--android:layout_height="wrap_content"-->
+                            <!--android:gravity="center"-->
+                            <!--android:text="Send\nMessage"-->
+                            <!--android:textColor="@color/fontText"-->
+                            <!--android:textSize="@dimen/_9sdp"-->
+                            <!--android:textStyle="bold"-->
+                            <!--android:typeface="serif" />-->
+                    <!--</LinearLayout>-->
+
+
+                <!--</LinearLayout>-->
+            <!--</android.support.v7.widget.CardView>-->
+        <!--</LinearLayout>-->
+
+        <!--<LinearLayout-->
+            <!--android:id="@+id/linearforwordProfile"-->
+            <!--android:orientation="horizontal"-->
+            <!--android:gravity="center"-->
+            <!--android:layout_width="match_parent"-->
+            <!--android:layout_height="wrap_content"-->
+            <!--android:background="@android:color/transparent"-->
+            <!--android:layout_weight="1">-->
+            <!--<android.support.v7.widget.CardView-->
+                <!--xmlns:card_view="http://schemas.android.com/apk/res-auto"-->
+                <!--android:layout_width="wrap_content"-->
+                <!--android:layout_height="wrap_content"-->
+                <!--android:gravity="center"-->
+                <!--android:background="@android:color/transparent"-->
+                <!--card_view:cardCornerRadius="@dimen/_2sdp">-->
+
+                <!--<LinearLayout-->
+                    <!--android:id="@+id/linearviewcont"-->
+                    <!--android:layout_width="match_parent"-->
+                    <!--android:layout_height="match_parent"-->
+                    <!--android:gravity="center"-->
+                    <!--android:background="@color/colorPrimary"-->
+                    <!--android:orientation="vertical">-->
+                    <!--<LinearLayout-->
+                        <!--android:layout_margin="@dimen/_2sdp"-->
+                        <!--android:layout_width="match_parent"-->
+                        <!--android:layout_height="match_parent"-->
+                        <!--android:gravity="center"-->
+                        <!--android:background="@color/backgroundcolorwhite"-->
+                        <!--android:orientation="vertical">-->
+
+                        <!--<ImageView-->
+                            <!--android:id="@+id/img_viewcontac"-->
+                            <!--android:layout_marginTop="@dimen/_2sdp"-->
+                            <!--android:layout_width="@dimen/_25sdp"-->
+                            <!--android:layout_height="@dimen/_25sdp"-->
+                            <!--android:background="@drawable/ic_visibility_black_24dp"-->
+                            <!--android:backgroundTint="@color/colormenu"-->
+                            <!--tools:ignore="VectorDrawableCompat"-->
+                            <!--android:scaleType="fitXY"/>-->
+
+                        <!--<TextView-->
+                            <!--android:layout_marginTop="@dimen/_4sdp"-->
+                            <!--android:layout_marginBottom="@dimen/_5sdp"-->
+                            <!--android:layout_width="@dimen/_65sdp"-->
+                            <!--android:layout_height="wrap_content"-->
+                            <!--android:gravity="center"-->
+                            <!--android:text="View\nContact"-->
+                            <!--android:textColor="@color/fontText"-->
+                            <!--android:textSize="@dimen/_9sdp"-->
+                            <!--android:textStyle="bold"-->
+                            <!--android:typeface="serif" />-->
+                    <!--</LinearLayout>-->
+
+
+                <!--</LinearLayout>-->
+            <!--</android.support.v7.widget.CardView>-->
+        <!--</LinearLayout>-->
+    <!--</LinearLayout>-->
+
+</LinearLayout>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/loginback"
+    tools:context=".MainActivity">
+
+    <!--<RelativeLayout-->
+        <!--android:layout_height="@dimen/_60sdp"-->
+        <!--android:layout_width="match_parent"-->
+        <!--tools:ignore="MissingConstraints">-->
+
+    <!--</RelativeLayout>-->
+
+    <LinearLayout
+        android:id="@+id/li"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        tools:ignore="MissingConstraints">
+        <RelativeLayout
+            android:orientation="vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <ImageView
+                android:layout_centerHorizontal="true"
+                android:layout_width="@dimen/_200sdp"
+                android:layout_height="@dimen/_80sdp"
+                app:srcCompat="@mipmap/logo" />
+
+        </RelativeLayout>
+        <TextView
+            android:visibility="gone"
+            android:id="@+id/txtviewmarq1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="@dimen/_4sdp"
+            android:ellipsize="marquee"
+            android:fadingEdge="horizontal"
+            android:background="@null"
+            android:marqueeRepeatLimit="marquee_forever"
+            android:scrollHorizontally="true"
+            android:textColor="@color/colorAccent"
+            android:textSize="@dimen/_14sdp"
+            android:typeface="serif"
+            android:text="Exclusive website for Brahmin Community."
+            android:singleLine="true" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:background="@null"
+            android:textColor="@color/colorAccent"
+            android:textSize="@dimen/_12sdp"
+            android:typeface="serif"
+            android:textStyle="bold"
+            android:text="Exclusive website for Brahmin Community."
+            android:singleLine="true" />
+        <LinearLayout
+            android:id="@+id/Linearmenu"
+            android:orientation="horizontal"
+            android:gravity="right|center"
+            android:layout_weight="1"
+            android:layout_marginRight="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:visibility="gone"
+                android:layout_width="@dimen/_38sdp"
+                android:layout_height="@dimen/_43sdp"
+                android:backgroundTint="@color/colorAccent"
+                android:background="@drawable/ic_menu_black_24dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_marginTop="@dimen/_60sdp"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:layout_height="@dimen/_210sdp"
+            android:layout_width="@dimen/_170sdp"
+            app:srcCompat="@drawable/ganesh"/>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "/Users/gtpl/Documents/Flutter-sdk/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/gtpl/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/gtpl/Documents/flutterProject/365Days/365DaysLocal/android/app/.cxx/RelWithDebInfo/4i1p6g6l/armeabi-v7a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/gtpl/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/gtpl/Documents/flutterProject/365Days/365DaysLocal/android/app/.cxx/RelWithDebInfo/4i1p6g6l/armeabi-v7a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}

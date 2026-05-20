@@ -1,0 +1,2 @@
+/Users/gtpl/Documents/365DaysNewProject/android/app/.cxx/RelWithDebInfo/6y4u3di1/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/gtpl/Documents/365DaysNewProject/android/app/.cxx/RelWithDebInfo/6y4u3di1/armeabi-v7a/CMakeFiles/rebuild_cache.dir

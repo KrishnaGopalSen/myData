@@ -1,0 +1,2 @@
+/Users/mackbookpro1/Documents/krishna/krishnaBit7/Backup/mudraOmSecurities/android/app/.cxx/RelWithDebInfo/6c4e3e6v/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/mackbookpro1/Documents/krishna/krishnaBit7/Backup/mudraOmSecurities/android/app/.cxx/RelWithDebInfo/6c4e3e6v/armeabi-v7a/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "/Users/mackbookpro1/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/mackbookpro1/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/mackbookpro1/Documents/krishna/krishnaBit7/Backup/MudraOm/mudraOmSecurities/android/app/.cxx/Debug/3k67h5f5/arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/mackbookpro1/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/mackbookpro1/Documents/krishna/krishnaBit7/Backup/MudraOm/mudraOmSecurities/android/app/.cxx/Debug/3k67h5f5/arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}

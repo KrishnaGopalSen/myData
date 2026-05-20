@@ -1,0 +1,61 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+      //  jcenter()./gradlew --stop
+
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.3.1'
+        classpath 'com.google.gms:google-services:4.3.15'
+//        classpath 'com.android.tools.build:gradle:4.0.2'
+        classpath 'com.github.dcendents:android-maven-gradle-plugin:1.5'
+//        classpath 'com.google.gms:google-services:4.3.15'
+
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+      //  maven { url 'https://jitpack.io' } // <--- THIS IS REQUIRED
+       // jcenter()
+        maven {
+            url = uri("https://jitpack.io")
+        }
+        mavenLocal()
+        flatDir {
+            dirs "libs"
+        }
+
+    }
+    repositories {
+        maven { url 'https://maven.google.com' }
+    }
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}
+
+
+//
+//        // NOTE: Do not place your application dependencies here; they belong
+//        // in the individual module build.gradle files
+//    }
+//}
+//
+//allprojects {
+//    repositories {
+//        google()
+//        jcenter()
+//
+//    }
+//}
+//
+//task clean(type: Delete) {
+//    delete rootProject.buildDir
+//}

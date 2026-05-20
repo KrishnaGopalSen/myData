@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_gravity="center"
+    android:gravity="center"
+    android:layout_weight="1"
+    android:layout_width="match_parent"
+    android:layout_margin="@dimen/_1sdp"
+    android:layout_height="wrap_content"
+    card_view:cardBackgroundColor="#fff">
+    <LinearLayout
+        android:layout_weight="1"
+        android:background="#fff"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_marginBottom="@dimen/_2sdp"
+            android:gravity="center|left"
+            android:orientation="horizontal"
+            android:background="@color/colorPrimary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <ImageView
+                android:layout_marginLeft="@dimen/_1sdp"
+                android:layout_centerHorizontal="true"
+                android:layout_width="@dimen/_155sdp"
+                android:layout_height="@dimen/_50sdp"
+                card_view:srcCompat="@mipmap/logo"/>
+            <LinearLayout
+                android:layout_weight="1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/closetxt"
+                android:textColor="@color/textwhite"
+                android:textStyle="bold"
+                android:textSize="@dimen/_12sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:gravity="center"
+                android:text="Close"
+                android:typeface="serif"
+                android:background="@color/colorAccent"
+                android:layout_width="@dimen/_80sdp"
+                android:layout_height="@dimen/_35sdp" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_marginBottom="@dimen/_2sdp"
+            android:layout_marginTop="@dimen/_35sdp"
+            android:layout_marginLeft="@dimen/_4sdp"
+            android:layout_marginRight="@dimen/_4sdp"
+            android:orientation="vertical"
+            android:gravity="bottom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:layout_width="@dimen/_17sdp"
+                    android:layout_height="wrap_content"
+                    android:text="  "
+                    android:textColor="@color/colorAccent"
+                    android:textSize="@dimen/_13sdp"
+                    android:typeface="serif"
+                    android:gravity="center|left" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="22dp"
+                    android:layout_weight="1"
+                    android:gravity="center|left"
+                    android:text=" Password Protect "
+                    android:textColor="@color/fontTextblack"
+                    android:textSize="@dimen/_11sdp"
+                    android:typeface="serif" />
+            </LinearLayout>
+            <EditText
+                android:id="@+id/txtpassword"
+                android:inputType="textMultiLine"
+                android:layout_width="match_parent"
+                android:ems="10"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_marginLeft="@dimen/_14sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:background="@null"
+                android:textSize="@dimen/_14sdp"
+                android:gravity="bottom|left"
+                android:textColor="@color/fontText"
+                android:hint="Please enter password protect"
+                android:textColorHint="@color/fonthint"
+                android:focusable="true"
+                android:typeface="serif"/>
+
+            <LinearLayout
+                android:layout_height="1dp"
+                android:layout_marginLeft="@dimen/_14sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:layout_width="match_parent"
+                android:background="@color/colorline"
+                android:layout_marginTop="@dimen/_4sdp"/>
+        </LinearLayout>
+
+
+
+
+        <androidx.cardview.widget.CardView
+            xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/declineButton"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            card_view:cardBackgroundColor="@color/backgroundcolorwhite">
+            <LinearLayout
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginBottom="@dimen/_3sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+<!--            By VN 21-june to remove height constraint to allow it accessible-->
+<!--                <TextView-->
+<!--                    android:textColor="@color/textwhite"-->
+<!--                    android:textStyle="bold"-->
+<!--                    android:textSize="@dimen/_12sdp"-->
+<!--                    android:gravity="center"-->
+<!--                    android:layout_marginRight="@dimen/_9sdp"-->
+<!--                    android:text="OK"-->
+<!--                    android:typeface="serif"-->
+<!--                    android:background="@color/colorAccent"-->
+<!--                    android:layout_width="@dimen/_120sdp"-->
+<!--                    android:layout_height="@dimen/_35sdp" />-->
+                <TextView
+                    android:textColor="@color/textwhite"
+                    android:textStyle="bold"
+                    android:textSize="@dimen/_12sdp"
+                    android:gravity="center"
+                    android:layout_marginRight="@dimen/_9sdp"
+                    android:layout_marginBottom="@dimen/_6sdp"
+                    android:layout_marginTop="@dimen/_6sdp"
+                    android:paddingTop="@dimen/_6sdp"
+                    android:paddingBottom="@dimen/_6sdp"
+                    android:text="OK"
+                    android:typeface="serif"
+                    android:background="@color/colorAccent"
+                    android:layout_width="@dimen/_120sdp"
+                    android:layout_height="wrap_content" />
+<!--                ends..-->
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
+

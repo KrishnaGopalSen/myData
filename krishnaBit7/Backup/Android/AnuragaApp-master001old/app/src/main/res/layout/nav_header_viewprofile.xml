@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/nav_header_height"
+    android:background="@drawable/side_nav_bar"
+    android:gravity="bottom"
+    android:orientation="horizontal"
+    android:paddingLeft="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+    android:paddingRight="@dimen/activity_horizontal_margin"
+    android:paddingBottom="@dimen/activity_vertical_margin"
+    android:theme="@style/ThemeOverlay.AppCompat.Dark">
+
+
+    <com.jashnasolutions.anuragamatrimony.HelperClass.CircleImageView
+        android:layout_width="@dimen/_75sdp"
+        android:layout_height="@dimen/_75sdp"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:layout_marginLeft="@dimen/_3sdp"
+        android:id="@+id/hederImg"
+        app:civ_border="true"
+        app:civ_borderColor="#FFF"
+        app:civ_selectorStrokeWidth="@dimen/_1sdp"
+        app:layout_behavior="io.vrinda.writersoutlet.widget.AvatarImageBehavior" />
+
+    <LinearLayout
+        android:layout_marginLeft="@dimen/_5sdp"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/txtHeder_ID"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/textwhite"
+            android:textStyle="bold"
+            android:typeface="serif"
+            android:paddingTop="@dimen/nav_header_vertical_spacing"
+            android:text=""
+            android:textAppearance="@style/TextAppearance.AppCompat.Body1" />
+
+        <TextView
+            android:id="@+id/textViewYear"
+            android:textColor="@color/textwhite"
+            android:textStyle="normal"
+            android:typeface="serif"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="" />
+
+        <TextView
+            android:id="@+id/textViewYear1"
+            android:textColor="@color/textwhite"
+            android:textStyle="normal"
+            android:typeface="serif"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:layout_width="@dimen/_95sdp"
+            android:layout_height="wrap_content"
+            android:drawableTint="@color/backgroundcolorwhite"
+            android:drawableRight="@drawable/ic_mode_edit_black_24dp"
+            android:text="Edit Profile" />
+
+    </LinearLayout>
+
+
+
+</LinearLayout>

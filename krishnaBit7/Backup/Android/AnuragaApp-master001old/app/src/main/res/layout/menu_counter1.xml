@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/_30sdp"
+    android:gravity="center|left"
+    android:textStyle="normal"
+    android:typeface="serif"
+    android:textColor="@color/textwhite"
+    android:background="@drawable/gradientbackground"
+    android:textAppearance="@style/TextAppearance.AppCompat.Body2" />

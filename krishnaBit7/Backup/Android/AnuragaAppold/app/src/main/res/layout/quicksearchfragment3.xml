@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/loginback">
+    <LinearLayout
+        android:gravity="center|left|top"
+        android:orientation="vertical"
+        android:layout_marginBottom="@dimen/_2sdp"
+        android:layout_marginTop="@dimen/_1sdp"
+        android:layout_marginLeft="@dimen/_3sdp"
+        android:layout_marginRight="@dimen/_3sdp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/backgroundcolorwhite"
+        tools:ignore="MissingConstraints">
+
+        <TextView
+            android:layout_marginBottom="@dimen/_12sdp"
+            android:layout_marginTop="@dimen/_18sdp"
+            android:layout_marginLeft="@dimen/_4sdp"
+            android:layout_marginRight="@dimen/_4sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/colorAccent"
+            android:textSize="@dimen/_14sdp"
+            android:typeface="serif"
+            android:text="Search by Profile Id"
+            android:gravity="center|left" />
+
+
+
+        <LinearLayout
+            android:layout_marginBottom="@dimen/_2sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginLeft="@dimen/_4sdp"
+            android:layout_marginRight="@dimen/_4sdp"
+            android:orientation="vertical"
+            android:gravity="bottom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:layout_width="@dimen/_17sdp"
+                    android:layout_height="wrap_content"
+                    android:text="  "
+                    android:textColor="@color/colorAccent"
+                    android:textSize="@dimen/_13sdp"
+                    android:typeface="serif"
+                    android:gravity="center|left" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center|left"
+                    android:text="Profile Id"
+                    android:textColor="@color/fontTextblack"
+                    android:textSize="@dimen/_11sdp"
+                    android:typeface="serif" />
+            </LinearLayout>
+            <EditText
+                android:id="@+id/txtserachByID"
+                android:inputType="textMultiLine"
+                android:layout_width="match_parent"
+                android:ems="10"
+                android:layout_height="@dimen/_38sdp"
+                android:layout_marginLeft="@dimen/_14sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:background="@null"
+                android:textSize="@dimen/_14sdp"
+                android:gravity="bottom|left"
+                android:textColor="@color/fontText"
+                android:typeface="serif"/>
+
+            <LinearLayout
+                android:layout_height="1dp"
+                android:layout_marginLeft="@dimen/_14sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:layout_width="match_parent"
+                android:background="@color/colorline"
+                android:layout_marginTop="@dimen/_4sdp"/>
+        </LinearLayout>
+
+
+        <TextView
+            android:layout_marginTop="@dimen/_34sdp"
+            android:layout_marginLeft="@dimen/_30sdp"
+            android:layout_marginRight="@dimen/_30sdp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center|left"
+            android:text="search by: Profile Id "
+            android:textColor="@color/fontTextblack"
+            android:textSize="@dimen/_11sdp"
+            android:typeface="serif" />
+
+        <RelativeLayout
+            android:background="@drawable/selector_login_button"
+            android:layout_height="@dimen/_45sdp"
+            android:layout_width="match_parent"
+            android:layout_marginTop="@dimen/_14sdp"
+            android:layout_marginBottom="@dimen/_130sdp"
+            android:layout_marginLeft="@dimen/_30sdp"
+            android:layout_marginRight="@dimen/_30sdp"
+            app:layout_marginTopPercent="65%"
+            android:layout_centerHorizontal="true"
+            android:id="@+id/button_Register">
+
+            <TextView
+                android:id="@+id/button_searchbyid"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_centerInParent="true"
+                android:gravity="center"
+                android:text="Search"
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:textColor="@color/textwhite"
+                android:textSize="@dimen/_15sdp"
+                android:typeface="serif" />
+
+        </RelativeLayout>
+
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

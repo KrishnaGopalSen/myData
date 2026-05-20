@@ -1,0 +1,2 @@
+/Users/gtpl/Documents/flutterProject/Vallabh/vallabhAgriTrade/android/app/.cxx/RelWithDebInfo/402h64c6/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/gtpl/Documents/flutterProject/Vallabh/vallabhAgriTrade/android/app/.cxx/RelWithDebInfo/402h64c6/arm64-v8a/CMakeFiles/rebuild_cache.dir

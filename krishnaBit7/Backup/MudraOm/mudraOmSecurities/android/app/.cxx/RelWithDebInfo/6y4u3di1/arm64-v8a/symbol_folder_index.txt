@@ -1,0 +1,1 @@
+/Users/gtpl/Documents/365DaysNewProject/build/app/intermediates/cxx/RelWithDebInfo/6y4u3di1/obj/arm64-v8a

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_viewContact"
+        android:icon="@drawable/ic_visibility_black_24dp"
+        android:title="View Contact" />
+
+    <item
+        android:id="@+id/navigation_shotProfile"
+        android:icon="@drawable/ic_check_black_24dp"
+        android:title="Shortlisted Profile" />
+
+    <item
+        android:id="@+id/navigation_ExpressInt"
+        android:icon="@drawable/ic_favorite_black_24dp"
+        android:title="Express Interest" />
+
+    <item
+        android:id="@+id/navigation_SendMessage"
+        android:icon="@drawable/ic_mail_black_24dp"
+        android:title="Send Message"/>
+
+    <item
+        android:id="@+id/navigation_forward"
+        android:icon="@drawable/ic_screen_share_black_24dp"
+        android:title="Forward Profiles" />
+
+</menu>

@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center|top"
+    android:gravity="center"
+    android:layout_margin="@dimen/_5sdp"
+    card_view:cardBackgroundColor="#ECEEEF"
+    card_view:cardCornerRadius="@dimen/_5sdp"
+    card_view:cardElevation="@dimen/_2sdp">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center|top"
+        android:gravity="center|top"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_marginBottom="@dimen/_2sdp"
+            android:gravity="center|left"
+            android:orientation="horizontal"
+            android:background="@color/colorPrimary"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_65sdp">
+            <ImageView
+                android:layout_marginLeft="@dimen/_1sdp"
+                android:layout_centerHorizontal="true"
+                android:layout_width="@dimen/_165sdp"
+                android:layout_height="@dimen/_55sdp"
+                card_view:srcCompat="@mipmap/logo"/>
+        </LinearLayout>
+
+
+        <!--<TextView-->
+            <!--android:layout_marginTop="@dimen/_16sdp"-->
+            <!--android:layout_width="match_parent"-->
+            <!--android:layout_height="wrap_content"-->
+            <!--android:gravity="center"-->
+            <!--android:text="@string/app_name"-->
+            <!--android:textAllCaps="false"-->
+            <!--android:textColor="@color/colorAccent"-->
+            <!--android:textSize="@dimen/_15sdp"-->
+            <!--android:typeface="serif"-->
+            <!--android:textStyle="bold" />-->
+        <LinearLayout
+            android:background="@color/colorPrimary"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_1sdp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_10sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginRight="@dimen/_10sdp"
+            android:layout_marginBottom="@dimen/_7sdp"
+            android:gravity="center|left"
+            android:text="If you like our app,please take a moment to rate it on Play Store."
+            android:textAllCaps="false"
+            android:textColor="@color/fontText"
+            android:textSize="@dimen/_13sdp"
+            android:textStyle="normal"
+            android:typeface="serif" />
+
+        <LinearLayout
+
+            android:layout_width="358dp"
+            android:layout_height="65dp"
+            android:backgroundTintMode="@color/colorAccent"
+            android:gravity="left">
+
+
+            <ImageView
+                android:id="@+id/txtRate"
+                android:layout_width="105dp"
+                android:layout_height="64dp"
+                android:layout_marginLeft="@dimen/_10sdp"
+                card_view:srcCompat="@drawable/happy" />
+
+            <ImageView
+                android:id="@+id/txtRate1"
+                android:layout_width="105dp"
+                android:layout_height="64dp"
+                android:layout_marginLeft="@dimen/_10sdp"
+                card_view:srcCompat="@drawable/ok" />
+
+            <ImageView
+                android:id="@+id/txtRate2"
+                android:layout_width="105dp"
+                android:layout_height="64dp"
+                android:layout_marginLeft="@dimen/_10sdp"
+                card_view:srcCompat="@drawable/sad" />
+
+        </LinearLayout>
+
+
+        <TextView
+            android:layout_marginTop="@dimen/_15sdp"
+            android:layout_marginLeft="@dimen/_10sdp"
+            android:layout_marginRight="@dimen/_10sdp"
+            android:layout_marginBottom="@dimen/_7sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center|left"
+            android:typeface="serif"
+            android:text="@string/mess"
+            android:textAllCaps="false"
+            android:textColor="@color/fontText"
+            android:textSize="@dimen/_13sdp"
+            android:textStyle="normal" />
+
+
+        <LinearLayout
+            android:layout_marginTop="@dimen/_10sdp"
+            android:background="@color/colorPrimary"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_1sdp"/>
+
+
+        <LinearLayout
+            android:layout_marginTop="@dimen/_18sdp"
+            android:layout_marginBottom="@dimen/_18sdp"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+
+            <TextView
+                android:layout_marginRight="@dimen/_20sdp"
+                android:id="@+id/ok"
+                android:layout_width="@dimen/_100sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:gravity="center"
+                android:text="No"
+                android:typeface="serif"
+                android:background="@color/colorAccent"
+                android:textColor="@color/textwhite"
+                android:textStyle="bold"
+                android:textSize="@dimen/_13sdp" />
+
+            <TextView
+                android:layout_marginLeft="@dimen/_20sdp"
+                android:id="@+id/Settings"
+                android:layout_width="@dimen/_100sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:gravity="center"
+                android:text="Yes"
+                android:typeface="serif"
+                android:background="@color/colorAccent"
+                android:textColor="@color/textwhite"
+                android:textStyle="bold"
+                android:textSize="@dimen/_13sdp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
+
+

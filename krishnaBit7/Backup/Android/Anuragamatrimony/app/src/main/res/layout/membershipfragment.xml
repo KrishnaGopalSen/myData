@@ -1,0 +1,663 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/loginback">
+    <LinearLayout
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <androidx.cardview.widget.CardView
+        android:id="@+id/linear01"
+        xmlns:card_view="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        card_view:cardBackgroundColor="#FFFFFF"
+        card_view:cardCornerRadius="1dp"
+        card_view:cardElevation="2dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_40sdp"
+            android:background="@color/colorAccent"
+            android:gravity="center|left"
+            android:orientation="vertical" >
+            <View
+                android:layout_height="@dimen/_1sdp"
+                android:layout_width="match_parent"
+                android:layout_marginTop="@dimen/_1sdp"
+                android:background="@color/backgroundcolorwhite"/>
+
+            <TextView
+                android:layout_marginLeft="@dimen/_10sdp"
+                android:id="@+id/tsttitles"
+                android:gravity="center"
+                android:layout_weight="1"
+                android:drawableLeft="@drawable/ic_arrow_back_black_24dp"
+                android:textSize="@dimen/_15sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:drawableTint="#ffffff"
+                android:textColor="@color/backgroundcolorwhite" />
+
+            <View
+                android:layout_height="@dimen/_1sdp"
+                android:layout_width="match_parent"
+                android:layout_marginTop="@dimen/_1sdp"
+                android:background="@color/backgroundcolorwhite"/>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+    <ScrollView
+        android:layout_below="@+id/linear01"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/_40sdp"
+        android:background="@android:color/transparent">
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:gravity="center|top"
+            android:background="@android:color/transparent"
+            android:orientation="vertical">
+            <LinearLayout
+                android:orientation="vertical"
+                android:gravity="center|top"
+                android:layout_weight="1"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:layout_marginLeft="@dimen/_5sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:layout_marginBottom="@dimen/_40sdp"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@android:color/transparent">
+                <TextView
+                    android:gravity="center"
+                    android:layout_weight="1"
+                    android:textSize="@dimen/_12sdp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Anuragamatrimony.com presents the following Membership Schemes."
+                    android:textColor="@color/fontText"
+                    android:typeface="serif"/>
+
+                <androidx.cardview.widget.CardView
+                    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    card_view:cardBackgroundColor="#FFFFFF"
+                    card_view:cardCornerRadius="@dimen/_10sdp"
+                    card_view:cardElevation="@dimen/_5sdp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/colorAccent"
+                        android:gravity="center|left"
+                        android:orientation="vertical" >
+                        <View
+                            android:layout_height="@dimen/_1sdp"
+                            android:layout_width="match_parent"
+                            android:layout_marginTop="@dimen/_1sdp"
+                            android:background="@color/backgroundcolorwhite"/>
+                        <LinearLayout
+                            android:gravity="center|left"
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+                            <LinearLayout
+                                android:gravity="center"
+                                android:orientation="vertical"
+                                android:layout_width="@dimen/_150sdp"
+                                android:layout_height="@dimen/_55sdp">
+                                <TextView
+                                    android:gravity="center"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:textColor="@color/textwhite"
+                                    android:background="@color/colorAccent"
+                                    android:textStyle="bold"
+                                    android:text="Silver Membership"
+                                    android:typeface="serif"/>
+                                <TextView
+                                    android:layout_marginTop="@dimen/_3sdp"
+                                    android:gravity="center"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:textColor="@color/textwhite"
+                                    android:background="@color/colorAccent"
+                                    android:textStyle="bold"
+                                    android:text="Rs. 1000/-"
+                                    android:typeface="serif"/>
+                            </LinearLayout>
+                                <TextView
+                                    android:id="@+id/paysilver"
+                                    android:gravity="center"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:layout_width="@dimen/_50sdp"
+                                    android:layout_height="match_parent"
+                                    android:textColor="@color/colorAccent"
+                                    android:background="@color/color_withe"
+                                    android:text="Pay Now"
+                                    android:textStyle="bold"
+                                    android:typeface="serif"/>
+
+                            <TextView
+                                android:id="@+id/viewsilver"
+                                android:gravity="center"
+                                android:textSize="@dimen/_12sdp"
+                                android:layout_weight="1"
+                                android:layout_width="wrap_content"
+                                android:layout_height="@dimen/_55sdp"
+                                android:textColor="@color/textwhite"
+                                android:drawableRight="@drawable/ic_play_arrow_black_24dp"
+                                android:drawableTint="#ffffff"
+                                android:background="@color/colorAccent"
+                                android:text="View Details"
+                                android:typeface="serif"/>
+                        </LinearLayout>
+                        <View
+                            android:layout_height="@dimen/_1sdp"
+                            android:layout_width="match_parent"
+                            android:layout_marginTop="@dimen/_1sdp"
+                            android:background="@color/backgroundcolorwhite"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView
+                    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                    android:id="@+id/cardviewsilver"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    card_view:cardBackgroundColor="@color/backgroundcolorwhite"
+                    card_view:cardCornerRadius="@dimen/_10sdp"
+                    card_view:cardElevation="@dimen/_5sdp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent"
+                        android:gravity="center|left"
+                        android:orientation="vertical" >
+                        <TextView
+                            android:gravity="center"
+                            android:layout_weight="1"
+                            android:textSize="@dimen/_16sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_30sdp"
+                            android:textColor="@color/textwhite"
+                            android:background="@color/colorAccent"
+                            android:text="Membership Packages  : Silver"
+                            android:typeface="serif"/>
+                        <TextView
+                            android:gravity="center|left"
+                            android:layout_marginTop="@dimen/_5sdp"
+                            android:layout_marginLeft="@dimen/_10sdp"
+                            android:layout_weight="1"
+                            android:textSize="@dimen/_12sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Subscription Period  :  180 Days"
+                            android:textColor="@color/fontText"
+                            android:typeface="serif"/>
+                        <TextView
+                            android:gravity="center|left"
+                            android:layout_marginTop="@dimen/_1sdp"
+                            android:layout_marginLeft="@dimen/_10sdp"
+                            android:layout_weight="1"
+                            android:textSize="@dimen/_12sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Package Cost  :  Rs 1000/- "
+                            android:textColor="@color/fontText"
+                            android:typeface="serif"/>
+                        <TextView
+                            android:gravity="center|left"
+                            android:layout_marginTop="@dimen/_1sdp"
+                            android:layout_marginLeft="@dimen/_10sdp"
+                            android:layout_weight="1"
+                            android:textSize="@dimen/_12sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Allowed Contacts/Address  :  75 "
+                            android:textColor="@color/fontText"
+                            android:typeface="serif"/>
+                        <TextView
+                            android:gravity="center"
+                            android:layout_marginTop="@dimen/_3sdp"
+                            android:layout_weight="1"
+                            android:textSize="@dimen/_12sdp"
+                            android:textStyle="bold"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="BENEFITS"
+                            android:textColor="@color/fontblack"
+                            android:typeface="serif"/>
+                        <WebView
+                            android:background="@android:color/transparent"
+                            android:id="@+id/webView3"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            tools:ignore="WebViewLayout" />
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+
+                <androidx.cardview.widget.CardView
+                    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/_2sdp"
+                    card_view:cardBackgroundColor="#FFFFFF"
+                    card_view:cardCornerRadius="@dimen/_10sdp"
+                    card_view:cardElevation="@dimen/_5sdp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/colorAccent"
+                        android:gravity="center|left"
+                        android:orientation="vertical" >
+                        <View
+                            android:layout_height="@dimen/_1sdp"
+                            android:layout_width="match_parent"
+                            android:layout_marginTop="@dimen/_1sdp"
+                            android:background="@color/backgroundcolorwhite"/>
+                        <LinearLayout
+                            android:gravity="center|left"
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+                            <LinearLayout
+                                android:gravity="center"
+                                android:orientation="vertical"
+                                android:layout_width="@dimen/_150sdp"
+                                android:layout_height="@dimen/_55sdp">
+                                <TextView
+                                    android:gravity="center"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:textColor="@color/textwhite"
+                                    android:background="@color/colorAccent"
+                                    android:textStyle="bold"
+                                    android:text="Gold Membership"
+                                    android:typeface="serif"/>
+                                <TextView
+                                    android:layout_marginTop="@dimen/_3sdp"
+                                    android:gravity="center"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:textColor="@color/textwhite"
+                                    android:background="@color/colorAccent"
+                                    android:textStyle="bold"
+                                    android:text="Rs 1500/-"
+                                    android:typeface="serif"/>
+                            </LinearLayout>
+                            <TextView
+                                android:id="@+id/payGolds"
+                                android:gravity="center"
+                                android:textSize="@dimen/_12sdp"
+                                android:layout_width="@dimen/_50sdp"
+                                android:layout_height="match_parent"
+                                android:textColor="@color/colorAccent"
+                                android:background="@color/color_withe"
+                                android:text="Pay Now"
+                                android:textStyle="bold"
+                                android:typeface="serif"/>
+
+                            <TextView
+                                android:id="@+id/viewGOLD"
+                                android:gravity="center"
+                                android:textSize="@dimen/_12sdp"
+                                android:layout_weight="1"
+                                android:layout_width="wrap_content"
+                                android:layout_height="@dimen/_55sdp"
+                                android:textColor="@color/textwhite"
+                                android:drawableRight="@drawable/ic_play_arrow_black_24dp"
+                                android:drawableTint="#ffffff"
+                                android:background="@color/colorAccent"
+                                android:text="View Details"
+                                android:typeface="serif"/>
+                        </LinearLayout>
+                        <View
+                            android:layout_height="@dimen/_1sdp"
+                            android:layout_width="match_parent"
+                            android:layout_marginTop="@dimen/_1sdp"
+                            android:background="@color/backgroundcolorwhite"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView
+                    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                    android:id="@+id/cardviewGold"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    card_view:cardBackgroundColor="@color/backgroundcolorwhite"
+                    card_view:cardCornerRadius="@dimen/_10sdp"
+                    card_view:cardElevation="@dimen/_5sdp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent"
+                        android:gravity="center|left"
+                        android:orientation="vertical" >
+                        <TextView
+                            android:gravity="center"
+                            android:layout_weight="1"
+                            android:textSize="@dimen/_16sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_30sdp"
+                            android:textColor="@color/textwhite"
+                            android:background="@color/colorAccent"
+                            android:text="Membership Packages  : Gold "
+                            android:typeface="serif"/>
+                        <TextView
+                            android:gravity="center|left"
+                            android:layout_marginTop="@dimen/_5sdp"
+                            android:layout_marginLeft="@dimen/_10sdp"
+                            android:layout_weight="1"
+                            android:textSize="@dimen/_12sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Subscription Period  :  360 Days"
+                            android:textColor="@color/fontText"
+                            android:typeface="serif"/>
+                        <TextView
+                            android:gravity="center|left"
+                            android:layout_marginTop="@dimen/_1sdp"
+                            android:layout_marginLeft="@dimen/_10sdp"
+                            android:layout_weight="1"
+                            android:textSize="@dimen/_12sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Package Cost  :  Rs 1500/- "
+                            android:textColor="@color/fontText"
+                            android:typeface="serif"/>
+                        <TextView
+                            android:gravity="center|left"
+                            android:layout_marginTop="@dimen/_1sdp"
+                            android:layout_marginLeft="@dimen/_10sdp"
+                            android:layout_weight="1"
+                            android:textSize="@dimen/_12sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Allowed Contacts/Address  :  100 "
+                            android:textColor="@color/fontText"
+                            android:typeface="serif"/>
+                        <TextView
+                            android:gravity="center"
+                            android:layout_marginTop="@dimen/_3sdp"
+                            android:layout_weight="1"
+                            android:textSize="@dimen/_12sdp"
+                            android:textStyle="bold"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="BENEFITS"
+                            android:textColor="@color/fontblack"
+                            android:typeface="serif"/>
+                        <WebView
+                            android:background="@android:color/transparent"
+                            android:id="@+id/webView2"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            tools:ignore="WebViewLayout" />
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+
+                <androidx.cardview.widget.CardView
+                    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/_2sdp"
+                    card_view:cardBackgroundColor="#FFFFFF"
+                    card_view:cardCornerRadius="@dimen/_10sdp"
+                    card_view:cardElevation="@dimen/_5sdp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/colorAccent"
+                        android:gravity="center|left"
+                        android:orientation="vertical" >
+                        <View
+                            android:layout_height="@dimen/_1sdp"
+                            android:layout_width="match_parent"
+                            android:layout_marginTop="@dimen/_1sdp"
+                            android:background="@color/backgroundcolorwhite"/>
+                        <LinearLayout
+                            android:gravity="center|left"
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+                            <LinearLayout
+                                android:gravity="center"
+                                android:orientation="vertical"
+                                android:layout_width="@dimen/_150sdp"
+                                android:layout_height="@dimen/_55sdp">
+                                <TextView
+                                    android:gravity="center"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:textColor="@color/textwhite"
+                                    android:background="@color/colorAccent"
+                                    android:textStyle="bold"
+                                    android:text="Platinium Membership"
+                                    android:typeface="serif"/>
+                                <TextView
+                                    android:layout_marginTop="@dimen/_3sdp"
+                                    android:gravity="center"
+                                    android:textSize="@dimen/_12sdp"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:textColor="@color/textwhite"
+                                    android:background="@color/colorAccent"
+                                    android:textStyle="bold"
+                                    android:text="Rs 5000/-"
+                                    android:typeface="serif"/>
+                            </LinearLayout>
+                            <TextView
+                                android:id="@+id/payplatim"
+                                android:gravity="center"
+                                android:textSize="@dimen/_12sdp"
+                                android:layout_width="@dimen/_50sdp"
+                                android:layout_height="match_parent"
+                                android:textColor="@color/colorAccent"
+                                android:background="@color/color_withe"
+                                android:text="Pay Now"
+                                android:textStyle="bold"
+                                android:typeface="serif"/>
+
+                            <TextView
+                                android:id="@+id/viewPlatinium"
+                                android:gravity="center"
+                                android:textSize="@dimen/_12sdp"
+                                android:layout_weight="1"
+                                android:layout_width="wrap_content"
+                                android:layout_height="@dimen/_55sdp"
+                                android:textColor="@color/textwhite"
+                                android:drawableRight="@drawable/ic_play_arrow_black_24dp"
+                                android:drawableTint="#ffffff"
+                                android:background="@color/colorAccent"
+                                android:text="View Details"
+                                android:typeface="serif"/>
+                        </LinearLayout>
+                        <View
+                            android:layout_height="@dimen/_1sdp"
+                            android:layout_width="match_parent"
+                            android:layout_marginTop="@dimen/_1sdp"
+                            android:background="@color/backgroundcolorwhite"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+
+
+
+                <androidx.cardview.widget.CardView
+                    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                    android:id="@+id/cardviewPlatinium"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    card_view:cardBackgroundColor="@color/backgroundcolorwhite"
+                    card_view:cardCornerRadius="@dimen/_10sdp"
+                    card_view:cardElevation="@dimen/_5sdp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent"
+                        android:gravity="center|left"
+                        android:orientation="vertical" >
+                        <TextView
+                            android:gravity="center"
+                            android:layout_weight="1"
+                            android:textSize="@dimen/_16sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_30sdp"
+                            android:textColor="@color/textwhite"
+                            android:background="@color/colorAccent"
+                            android:text="Membership Packages  : Platinium "
+                            android:typeface="serif"/>
+                        <TextView
+                            android:gravity="center|left"
+                            android:layout_marginTop="@dimen/_5sdp"
+                            android:layout_marginLeft="@dimen/_10sdp"
+                            android:layout_weight="1"
+                            android:textSize="@dimen/_12sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Subscription Period  :  2 years"
+                            android:textColor="@color/fontText"
+                            android:typeface="serif"/>
+                        <TextView
+                            android:gravity="center|left"
+                            android:layout_marginTop="@dimen/_1sdp"
+                            android:layout_marginLeft="@dimen/_10sdp"
+                            android:layout_weight="1"
+                            android:textSize="@dimen/_12sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Package Cost  :  Rs 5000/- "
+                            android:textColor="@color/fontText"
+                            android:typeface="serif"/>
+                        <TextView
+                            android:gravity="center|left"
+                            android:layout_marginTop="@dimen/_1sdp"
+                            android:layout_marginLeft="@dimen/_10sdp"
+                            android:layout_weight="1"
+                            android:textSize="@dimen/_12sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Allowed Contacts/Address  :  200 "
+                            android:textColor="@color/fontText"
+                            android:typeface="serif"/>
+                        <TextView
+                            android:gravity="center"
+                            android:layout_marginTop="@dimen/_3sdp"
+                            android:layout_weight="1"
+                            android:textSize="@dimen/_12sdp"
+                            android:textStyle="bold"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="BENEFITS"
+                            android:textColor="@color/fontblack"
+                            android:typeface="serif"/>
+                        <WebView
+                            android:background="@android:color/transparent"
+                            android:id="@+id/webView1"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            tools:ignore="WebViewLayout" />
+                        <TextView
+                            android:id="@+id/txtviews"
+                            android:gravity="center|left"
+                            android:layout_marginTop="@dimen/_5sdp"
+                            android:layout_marginLeft="@dimen/_10sdp"
+                            android:layout_marginRight="@dimen/_10sdp"
+                            android:layout_marginBottom="@dimen/_5sdp"
+                            android:layout_weight="1"
+                            android:textSize="@dimen/_12sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text=""
+                            android:textColor="#E20101"
+                            android:typeface="serif"/>
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+
+
+                <androidx.cardview.widget.CardView
+                    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                    android:id="@+id/cardviewFree"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:layout_marginBottom="@dimen/_10sdp"
+                    card_view:cardBackgroundColor="@color/backgroundcolorwhite"
+                    card_view:cardCornerRadius="@dimen/_10sdp"
+                    card_view:cardElevation="@dimen/_5sdp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent"
+                        android:gravity="center|left"
+                        android:orientation="vertical" >
+                        <TextView
+                            android:gravity="center"
+                            android:layout_weight="1"
+                            android:textSize="@dimen/_16sdp"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_30sdp"
+                            android:textColor="@color/textwhite"
+                            android:background="@color/colorAccent"
+                            android:text="Membership Packages  : Free"
+                            android:typeface="serif"/>
+
+                        <TextView
+                            android:gravity="center"
+                            android:layout_marginTop="@dimen/_5sdp"
+                            android:layout_weight="1"
+                            android:textSize="@dimen/_12sdp"
+                            android:textStyle="bold"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="BENEFITS"
+                            android:textColor="@color/fontblack"
+                            android:typeface="serif"/>
+                        <WebView
+                            android:background="@android:color/transparent"
+                            android:id="@+id/webView4"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            tools:ignore="WebViewLayout" />
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

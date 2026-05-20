@@ -1,0 +1,256 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Anuraga Matrimony</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="error_invalid_password">Enter valid password</string>
+    <string name="error_field_required">Fields required</string>
+    /**************************************/
+    <string name="Register_title1">Create a free photo profile</string>
+    <string name="Register_title2">Search for your suitable match</string>
+    <string name="Register_title3">Send SMS to Interested Profiles</string>
+    <string name="Register_title4">Get unlimited Proposals !</string>
+    <string name="Register_title5">Accept or Decline Proposals</string>
+    <string name="hint_cancel">Cancel</string>
+    <string name="hint_registernow">Registration</string>
+    <string name="hint_login">Login</string>
+    <string name="hint_forgotpass">Forgot Password : </string>
+    <string name="hint_password">   Password  *</string>
+    <string name="hint_loginid">   Login Id  *</string>
+    <string name="title_activity_view_profile">ViewProfile</string>
+    <string name="loading_msg">Please Wait ! \n Loading....</string>
+
+
+    <string name="mess">Are you sure you want to exit Anuraga Matrimony App ?</string>
+    <string name="rate">Anuraga Matrimony strive to work for the satisfaction of the customers.We appreciate your comments and try to resolve your issue at the earliest. Please text your problems below and Submit.</string>
+
+
+    <string name="name">Name</string>
+
+    <string name="hint_abooutmea">About Me</string>
+    <string name="hint_gen">General</string>
+    <string name="hint_mStatus">Marital Status</string>
+    <string name="hint_age">Age</string>
+    <string name="hint_DoB">Date of Birth</string>
+    <string name="hint_Height">Height</string>
+    <string name="hint_PhysicalStatus">Physical Status</string>
+    <string name="hint_childStus">Children Status</string>
+    <string name="hint_nochild">No. of Children</string>
+    <string name="hint_livlocation">Living Location</string>
+    <string name="hint_abooutme">About Myself   : </string>
+    <string name="hint_abooutme1">About Myself</string>
+    <string name="hint_relisocial">Religion and Social</string>
+    <string name="hint_Subcaste">Sub Caste</string>
+    <string name="hint_mothertone">Mother Tongue</string>
+    <string name="hint_SubSect">Sub Sect</string>
+    <string name="hint_DOB">Date of Birth</string>
+    <string name="hint_TOB">Time of Birth</string>
+    <string name="hint_TOB1">With just click of a button, your horoscope is matched with other member and gives
+                             you the result of Ashtakoot Matching details (Which Includes Matching of Varna, Vashya,
+                             Tara (Star), Yoni, Maitri koota, Gana koota, Bhakoota (Rashi) and Nadi ) along with comments
+                             for a favourable Match.This Astro Matching Service is provided by a renowned Performance-Driven
+                             Astrology Software Service platform.</string>
+
+<!--    <string name="hint_TOB2">You can avail this service for additional payment of Rs.500/- (Valid through your Silver / Gold / Platinium Membership ).-->
+<!--        For Further assistance call on 8105626363.</string>-->
+    <string name="hint_TOB2">You can avail this benefit for FREE with paid membership.</string>
+    <string name="hint_PoB">Place of Birth</string>
+
+    <string name="hint_PoB1">Basic Astrological matching results are provided, Further we advise you to consult your       Astrologer prior to final decision.</string>
+    <string name="hint_Gotra">Gotra(m)</string>
+    <string name="hint_Gotra1">Astrological Match Making Service is provided be a third party software. Making use of this astrological service is solely at your own discretion and Anuraga matrimony does not hold any liability towards calculations, results, points, conclusions and comments provided.</string>
+    <string name="hint_Star">Star</string>
+    <string name="hint_Rashi">Rashi</string>
+    <string name="hint_Rashi1">Rashi / Moon sign</string>
+    <string name="hint_Paada">Paada</string>
+    <string name="hint_prolife">Professional Life</string>
+    <string name="hint_Education">Education</string>
+    <string name="hint_eduDetail">Education Detail</string>
+    <string name="hint_eduDetail1">Educational Details</string>
+    <string name="hint_Occupation">Occupation </string>
+    <string name="hint_Occupation1">Country </string>
+    <string name="hint_OccutDeti">Occupation Detail</string>
+    <string name="hint_empin">Employed in</string>
+    <string name="hint_annuIncom">Annual Income</string>
+    <string name="hint_Appearance">Appearance</string>
+    <string name="hint_BodyType">Body Type</string>
+    <string name="hint_Weight">Weight</string>
+    <string name="hint_Complexion">Complexion</string>
+    <string name="hint_BloodGroup">Blood Group</string>
+    <string name="hint_EatingHabits">Eating Habits</string>
+    <string name="hint_Smoke">Smoking Habit</string>
+    <string name="hint_Drink">Drinking Habit</string>
+    <string name="hint_Hobbies">Hobbies</string>
+    <string name="hint_Interests">Interests</string>
+    <string name="hint_FamilyDetails">Family Details </string>
+    <string name="hint_FamilyValues">Family Values</string>
+    <string name="hint_FamilyStatus">Family Status</string>
+    <string name="hint_FamilyType">Family Type</string>
+    <string name="hint_AncestralOrigin">Ancestral Origin</string>
+    <string name="hint_fatOccup">Father\'s Occupation</string>
+    <string name="hint_motherOcc">Mother\'s Occupation</string>
+    <string name="hint_fatherlivst">Father Living Status</string>
+    <string name="hint_motherlivst">Mother Living Status</string>
+    <string name="hint_elderbro">No. of Elder Brother</string>
+    <string name="hint_eldersis">No. of Elder Sister</string>
+    <string name="hint_yangbro">No. of Younger Brother</string>
+    <string name="hint_yangsis">No. of Younger Sister</string>
+    <string name="hint_bromerg">No. of Brothers Married</string>
+    <string name="hint_nosismerg">No. of Sisters Married</string>
+    <string name="hint_aboutfam">About family  :</string>
+    <string name="hint_aboutfam1">About My Family</string>
+    <string name="hint_Father">Father\'s Name</string>
+    <string name="hint_Father1">Father Living Status</string>
+    <string name="hint_Father4">Alive</string>
+    <string name="hint_Father5">Not Alive</string>
+    <string name="hint_mother">Mother\'s Name</string>
+    <string name="hint_mother1">Mother Living Status</string>
+    <string name="hint_AncestralOrigin1">Ancestral / Family origin</string>
+
+
+    <string name="hint_opction1">You are very special for me. I want to know more about you. Please contact me at the earliest.</string>
+    <string name="hint_opction2">We found your profile to be a good match. Please contact us to proceed further.</string>
+<!--    new added option4 new by VN 5-sep-2023-->
+    <string name="hint_opction3">I am searching for person like you. Please send me your contact details. </string>
+    <string name="hint_opction4">I am interested in your profile. If you are interested in my profile, then please contact me. </string>
+
+    <string name="hint_partnerprefer">Partner Preference</string>
+    <string name="hint_agebetbeen">Age between</string>
+    <string name="hint_heghtbetbeen">Height between</string>
+    <string name="hint_havechild">Have Children</string>
+    <string name="hint_CountryLivingin">Country Living in</string>
+    <string name="hint_Expectation">Expectation</string>
+    <string name="title_activity_dashboard">Dashboard</string>
+    <string name="title_activity_Search">Search</string>
+    <string name="title_activity_instrecd">Interest Received</string>
+    <string name="title_activity_instrecd1">Interest Send</string>
+    <string name="title_activity_instrecd11">Messages Received</string>
+    <string name="title_activity_instrecd111">Messages Send</string>
+    <string name="title_activity_SearchR">Search Result</string>
+    <string name="title_activity_matching">Matching Profiles</string>
+    <string name="title_activity_matching1">Profile Suggested by admin</string>
+    <string name="title_activity_shot">My Shortlisted Profiles</string>
+    <string name="title_activity_SearchByid">Search by Profile Id</string>
+    <string name="title_activity_mess">Message Box</string>
+    <string name="title_activity_mess1">My Saved Search</string>
+    <string name="title_activity_mess2">Member Request</string>
+
+
+    <string name="hint_Horoscope">Horoscope</string>
+    <string name="hint_matching">Profile Suggested by admin</string>
+    <string name="hint_viewAll">View All</string>
+
+
+    <string name="hint_emailaddress">Email address</string>
+    <string name="hint_userpassword">Choose Password</string>
+    <string name="hint_username">Name of Bride / Groom</string>
+    <string name="hint_usersubcaste">Sub Caste</string>
+    <string name="hint_userGender">Gender</string>
+    <string name="radio_male">Male</string>
+    <string name="radio_female">Female</string>
+    <string name="hint_userSubSect">Sub Sect</string>
+    <string name="hint_userSubSect1">Iyer</string>
+    <string name="hint_userSubSect2">Madhwa</string>
+    <string name="hint_userMobile">Mobile</string>
+    <string name="hint_userprofilecreated">Profile created by</string>
+    <string name="hint_usercontinue">Continue to Register</string>
+    <string name="radio_liveme">Living with me</string>
+    <string name="radio_nome">Not Living with me</string>
+    <string name="hint_Reference">Reference by</string>
+    <!--<string name="hint_abouthint">Important! Please do not enter  any contact information like phone/mobile number, e-mail ID, residential/office address, etc.</string>-->
+    <string name="hint_abouthint">Describe what kind of person you are!! A good description will give you a better response. </string>
+    <string name="hint_PhoneNo">Phone No.</string>
+    <string name="hint_citizenship">Citizenship</string>
+    <string name="hint_Country">Country</string>
+    <string name="hint_SelectState">Select State</string>
+    <string name="hint_SelectCity">Select City</string>
+    <string name="hint_ContactAddress">Contact Address</string>
+    <string name="hint_pincode">Pincode</string>
+    <string name="hint_ResidingStatus">Residing Status</string>
+    <string name="hint_salary">Salary/Income Per Year</string>
+    <string name="hint_Minimum">Select Minimum Age</string>
+    <string name="hint_Maximum">Select Maximum Age</string>
+    <string name="hint_Minimum1">Select Minimum Height</string>
+    <string name="hint_Maximum1">Select Maximum Height</string>
+    <string name="hint_edu">Educational Preferences</string>
+    <string name="hint_occ">Occupational Preferences</string>
+    <string name="hint_loc">Location Preference</string>
+    <string name="hint_exption">Add Expectation in 250 characters !</string>
+
+    <string name="radio_Yes">Required</string>
+    <string name="radio_No">Not Interested</string>
+
+    <string name="Radio_Yes">Yes</string>
+    <string name="Radio_No">No</string>
+    <!--    Added for horoscope not interested change to not required-->
+    <string name="radio_No2">Not Required</string>
+    <!--    ends..-->
+    <string name="radio_Occasionally">Occasionally</string>
+    <string name="radio_dost">Does not Matter</string>
+    <string name="hint_hours">Hours</string>
+    <string name="hint_minute">Minute</string>
+    <string name="hint_AMPM">AM/PM</string>
+
+    <string name="hint_viewProf">Viewed Contacts</string>
+    <string name="hint_viewProf11">Shortlisted Profiles</string>
+    <string name="hint_viewProf1">Matching Profiles</string>
+    <string name="hint_seavserch">My Saved Search</string>
+    <string name="hint_persnaldet">Save My Personnel detail</string>
+    <string name="hint_Contactdet">Save My Contact detail</string>
+    <string name="hint_Occdet">Save My Occupational detail</string>
+    <string name="hint_Lifestyleet">Save My Lifestyle detail</string>
+    <string name="hint_Astrological">Save My Astrological detail</string>
+    <string name="hint_Family">Save My Family detail</string>
+    <string name="hint_Parents">Save My Parents detail</string>
+    <string name="hint_Partner">Save My Partner Preference</string>
+    <string name="hint_star01">Select Star(Nakshatra)</string>
+    <string name="hint_moons01">Select Moon sign(Rashi)</string>
+    <string name="hint_paada01">Unknown</string>
+    <string name="hint_FamilyV01">Select Family Values</string>
+    <string name="hint_FamilyT01">Select Family Type</string>
+    <string name="hint_FamilyStatus01">Select Family Status</string>
+    <string name="hint_Familybro">None</string>
+    <string name="hint_Lokingfor">Looking for</string>
+
+    <string name="hint_persnalUpdate">Personnel detail has been Submitted successfully.</string>
+    <string name="hint_persnalUpdate1">Contact detail has been Submitted successfully.</string>
+    <string name="hint_persnalUpdate2">Occupational Attributes detail has been Submitted successfully.</string>
+    <string name="hint_persnalUpdate3">Lifestyle detail has been Submitted successfully.</string>
+    <string name="hint_persnalUpdate4">Astrological detail has been Submitted successfully.</string>
+    <string name="hint_persnalUpdate5">Family detail has been Submitted successfully.</string>
+    <string name="hint_persnalUpdate6">Parents detail has been Submitted successfully.</string>
+    <string name="hint_persnalUpdate8">Thank you for registering with Anuraga Matrimony. Your Profile is submitted for verification. This process will take 1-2 working hours. You will be informed through SMS and E-mail once it is done. You can access the full application and Search profiles after verification only. For any Help Please call on 8105626363.</string>
+
+    <string name="title_virifiya">Your Profile is not verified yet.\nVerification of your profile will be done in 1-2 Working Hours and you will be intimated by SMS and Email. You will be able to access complete app after your profile verification.\n\nPlease call on 8105626363 for any assistance.</string>
+
+    <string name="hint_emailID">Enter your email address.</string>
+    <string name="hint_names">Enter your name.</string>
+    <string name="hint_SubCaste">Select Sub Caste</string>
+    <string name="hint_Subsect">Select Sub Sect</string>
+    <string name="hint_MT">Select Mother Tongue</string>
+    <string name="hint_Mobil">Enter your mobile</string>
+    <string name="hint_setProf">Select profile created by</string>
+    <string name="hint_persnal">Personal Details</string>
+    <string name="title_menu">My Profile</string>
+    <string name="title_search">Search</string>
+    <string name="hint_notfill">Not filled</string>
+    <string name="title_activity_registration01">Registration</string>
+    <string name="title_activity_personal_details02">Personal Details</string>
+    <string name="title_activity_contactdetails03">Contact Details</string>
+    <string name="title_activity_occupational_attributes">Occupational Attributes</string>
+    <string name="title_activity_lifestyle_detail">Lifestyle Detail</string>
+    <string name="title_activity_astrological_details05">Astrological Detail</string>
+    <string name="title_activity_family_details07">Family Detail</string>
+    <string name="title_activity_parents_details08">Parents Detail</string>
+    <string name="title_activity_partner_preference09">Partner Preference</string>
+    <string name="title_activity_edit01">Edit personal Details</string>
+    <string name="title_edit">Edit Profile</string>
+
+    <string name="title_hints">Thank You for creating your profile.\n\n Your Profile is submitted and verification of the same will be done in 1-2 working hours.  Once your profile is verified you will be notified by SMS and E-mail, after which you will be able to access the complete application.</string>
+    <string name="title_hints1">Your profile has been blocked please login after verification.\n\nPlease call on 8105626363 for any assistance.</string>
+    <string name="title_hints2">Please upload your photo to Continue.</string>
+    <string name="title_hints3">If you are unable to Upload, Please call on 8105626363 for help.</string>
+    <!--Added by RM 25 Aug-->
+    <string name="title_hints4">Admin verification is pending. You will notified through SMS and Email, once it is verified. Kindly allow 2-3 Working Hours for the same.</string>
+    <!--End-->
+</resources>

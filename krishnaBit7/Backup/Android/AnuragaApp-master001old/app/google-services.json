@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "1007734061064",
+    "firebase_url": "https://anuraga-matrimony.firebaseio.com",
+    "project_id": "anuraga-matrimony",
+    "storage_bucket": "anuraga-matrimony.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1007734061064:android:2dedc666f3509216",
+        "android_client_info": {
+          "package_name": "com.jashnasolutions.anuragamatrimony"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1007734061064-49tnpjkacgss93e1g25mpjddhl2674d1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOBSeK4f_QGb-lXHfSWaOmLCVaTeix_Eg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1007734061064-49tnpjkacgss93e1g25mpjddhl2674d1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

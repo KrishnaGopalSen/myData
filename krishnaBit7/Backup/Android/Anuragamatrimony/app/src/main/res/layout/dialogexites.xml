@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center|top"
+    android:gravity="center"
+    android:layout_margin="@dimen/_5sdp"
+    card_view:cardBackgroundColor="@color/colorPrimary"
+    card_view:cardCornerRadius="@dimen/_5sdp"
+    card_view:cardElevation="@dimen/_2sdp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center|top"
+        android:gravity="center|top"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_marginBottom="@dimen/_2sdp"
+            android:gravity="center|left"
+            android:orientation="horizontal"
+            android:background="@color/colorAccent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <ImageView
+                android:layout_marginLeft="@dimen/_1sdp"
+                android:layout_centerHorizontal="true"
+                android:layout_width="@dimen/_155sdp"
+                android:layout_height="@dimen/_50sdp"
+                card_view:srcCompat="@mipmap/logo"/>
+        </LinearLayout>
+
+
+        <TextView
+            android:layout_marginTop="@dimen/_25sdp"
+            android:layout_marginLeft="@dimen/_10sdp"
+            android:layout_marginRight="@dimen/_10sdp"
+            android:layout_marginBottom="@dimen/_7sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center|left"
+            android:typeface="serif"
+            android:text="Profile Not Completed, Do you want to quit..   "
+            android:textAllCaps="false"
+            android:textColor="@color/textwhite"
+            android:textSize="@dimen/_15sdp"
+            android:textStyle="normal" />
+
+
+        <LinearLayout
+            android:layout_marginTop="@dimen/_20sdp"
+            android:background="#ffc936"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_1sdp"/>
+
+        <LinearLayout
+            android:layout_marginTop="@dimen/_15sdp"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:gravity="center|right"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/Settings"
+                android:layout_width="@dimen/_55sdp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:gravity="center"
+                android:text="Yes"
+                android:textStyle="bold"
+                android:typeface="serif"
+                android:textColor="#ffc936"
+                android:textSize="@dimen/_14sdp" />
+
+            <TextView
+                android:id="@+id/ok"
+                android:layout_marginRight="@dimen/_27sdp"
+                android:layout_marginLeft="@dimen/_5sdp"
+                android:layout_width="@dimen/_55sdp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="No"
+                android:textStyle="bold"
+                android:typeface="serif"
+                android:textColor="#ffc936"
+                android:textSize="@dimen/_14sdp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
+
+

@@ -1,0 +1,2 @@
+/Users/gtpl/Documents/flutterProject/365Days/365DaysNewProject/android/app/.cxx/Debug/3c664119/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/gtpl/Documents/flutterProject/365Days/365DaysNewProject/android/app/.cxx/Debug/3c664119/armeabi-v7a/CMakeFiles/rebuild_cache.dir

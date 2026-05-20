@@ -1,0 +1,63 @@
+apply plugin: 'com.android.library'
+apply plugin: 'maven-publish'
+group = 'com.github.florent37'
+
+android {
+    namespace 'com.github.florent37.arclayout'
+    compileSdkVersion 34
+    buildToolsVersion '35.0.0'
+
+    defaultConfig {
+        minSdk 21
+        //noinspection OldTargetApi
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+    implementation libs.appcompat
+//    implementation "androidx.appcompat:appcompat:$project.supportVersion"
+}
+
+/*
+ext {
+    bintrayRepo = 'maven'
+    bintrayName = 'ArcLayout'
+    orgName = 'florent37'
+
+    publishedGroupId = 'com.github.florent37'
+    libraryName = 'ArcLayout'
+    artifact = 'arclayout'
+
+    libraryDescription = 'ArcLayout'
+
+    siteUrl = 'https://github.com/florent37/ArcLayout'
+    gitUrl = 'https://github.com/florent37/ArcLayout.git'
+
+    libraryVersion = "1.0.5"
+
+    developerId = 'florent37'
+    developerName = 'Florent Champigny'
+    developerEmail = 'champigny.florent@gmail.com'
+
+    licenseName = 'The Apache Software License, Version 2.0'
+    licenseUrl = 'http://www.apache.org/licenses/LICENSE-2.0.txt'
+    allLicenses = ["Apache-2.0"]
+}
+
+if (project.rootProject.file('local.properties').exists()) {
+    apply from: rootProject.file('gradle/install-v1.gradle')
+    apply from: rootProject.file('gradle/bintray-android-v1.gradle')
+}
+*/
+

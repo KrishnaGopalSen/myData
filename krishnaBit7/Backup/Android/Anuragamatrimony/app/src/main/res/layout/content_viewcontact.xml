@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layout_gravity="center|left|top"
+    android:background="@drawable/loginback"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior"
+    tools:context=".HomePackage.ViewContactActivity"
+    tools:showIn="@layout/app_bar_viewcontact">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="@color/colorPrimary"
+        android:layout_width="match_parent"
+        android:gravity="center|left"
+        android:weightSum="2"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:id="@+id/lin"
+            android:layout_width="match_parent"
+            android:layout_height="38dp"
+            android:layout_marginRight="@dimen/_1sdp"
+            android:layout_weight="1"
+            android:background="@color/colorAccent"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/btnPrevious"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_9sdp"
+                android:background="@color/colorAccent"
+                android:gravity="center"
+                android:text="Previous membership Contacts"
+                android:textColor="@color/textwhite"
+                android:textSize="@dimen/_8sdp"
+                android:typeface="serif" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_marginTop="@dimen/_1sdp"
+            android:layout_marginRight="@dimen/_1sdp"
+            android:gravity="center"
+            android:layout_weight="1"
+            android:background="@color/colorAccent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:id="@+id/txtCurrent"
+                android:layout_margin="@dimen/_8sdp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:typeface="serif"
+                android:text="Current membership Contacts"
+                android:gravity="center"
+                android:textSize="@dimen/_10sdp"
+                android:textColor="@color/textwhite"/>
+
+        </LinearLayout>
+        <LinearLayout
+            android:visibility="gone"
+            android:gravity="center"
+            android:layout_weight="1"
+            android:background="@color/colorAccent"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent">
+            <TextView
+                android:id="@+id/txtpages"
+                android:layout_margin="@dimen/_8sdp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:typeface="serif"
+                android:text="Previous membership Contacts"
+                android:gravity="center"
+                android:textSize="@dimen/_10sdp"
+                android:textColor="@color/textwhite"/>
+        </LinearLayout>
+
+
+
+
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_marginTop="@dimen/_1sdp"
+        android:layout_weight="1"
+        android:id="@+id/recycler_viewResult"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <Button
+        android:visibility="gone"
+        android:id="@+id/btnLoadMore"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_32sdp"
+        android:text="Load More"
+        android:background="@color/colorAccent"
+        android:textColor="@color/textwhite"
+        android:textStyle="bold"
+        android:typeface="serif"
+        android:textAllCaps="false"
+        android:gravity="center"/>
+
+</LinearLayout>
